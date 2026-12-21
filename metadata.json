@@ -1,0 +1,6 @@
+{
+  "name": "MK Digital Studio",
+  "description": "Independent digital solutions studio founded by Malak Kharbech in Tunisia — web development, business intelligence, digital business solutions, and automation & AI.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

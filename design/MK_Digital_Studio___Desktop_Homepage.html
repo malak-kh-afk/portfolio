@@ -1,0 +1,1212 @@
+<!DOCTYPE html><html lang="en" dir="ltr" class="scroll-smooth"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>MK Digital Studio — Web Development, Business Intelligence &amp; Digital Solutions</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="322fc8acafe8a9ce===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'deep-burgundy': '#481B37',
+        'primary-rose': '#C65387',
+        'dusty-pink': '#E9A8C5',
+        'soft-blush': '#FCECF3',
+        'warm-ivory': '#FFF8FB',
+        'dark-charcoal': '#29232A',
+        'success': '#2E4F23',
+        'on-success': '#FFFFFF',
+        'warning': '#8A5A00',
+        'on-warning': '#FFFFFF',
+        'error': '#BA1A1A',
+        'on-error': '#FFFFFF',
+        'light-primary': '#481B37',
+        'light-on-primary': '#FFFFFF',
+        'light-primary-container': '#FCECF3',
+        'light-on-primary-container': '#481B37',
+        'light-secondary': '#FCECF3',
+        'light-on-secondary': '#481B37',
+        'light-surface': '#FFF8FB',
+        'light-surface-container-low': '#FFFBFF',
+        'light-surface-container': '#FCECF3',
+        'light-surface-container-high': '#F0DEE5',
+        'light-on-surface': '#29232A',
+        'light-on-surface-variant': '#504349',
+        'light-outline': '#827379',
+        'light-outline-variant': '#D3C2C9',
+      },
+      borderRadius: {
+        'none': '0px',
+        'sm': '4px',
+        'DEFAULT': '6px',
+        'md': '8px',
+        'lg': '12px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section-sm': '48px',
+        'section-lg': '88px',
+        'page-margin': '24px',
+      },
+      fontFamily: {
+        'display': ['"Cormorant Garamond"', 'sans-serif'],
+        'headline': ['"Cormorant Garamond"', 'sans-serif'],
+        'body': ['"Lato"', 'sans-serif'],
+        'label': ['"Lato"', 'sans-serif'],
+        'mono': ['"Red Hat Mono"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['60px', { lineHeight: '64px', letterSpacing: '-0.75px', fontWeight: '600' }],
+        'display-lg-mobile': ['32px', { lineHeight: '38px', letterSpacing: '-0.5px', fontWeight: '600' }],
+        'display-md': ['48px', { lineHeight: '54px', letterSpacing: '-0.5px', fontWeight: '600' }],
+        'display-md-mobile': ['30px', { lineHeight: '36px', letterSpacing: '-0.25px', fontWeight: '600' }],
+        'headline-lg': ['36px', { lineHeight: '42px', letterSpacing: '-0.25px', fontWeight: '600' }],
+        'headline-lg-mobile': ['26px', { lineHeight: '32px', letterSpacing: '0px', fontWeight: '600' }],
+        'headline-md': ['24px', { lineHeight: '32px', letterSpacing: '-0.15px', fontWeight: '700' }],
+        'headline-sm': ['18px', { lineHeight: '26px', letterSpacing: '0px', fontWeight: '700' }],
+        'body-lg': ['18px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['16px', { lineHeight: '26px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-sm': ['14px', { lineHeight: '20px', letterSpacing: '0.1px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0.25px', fontWeight: '700' }],
+        'label-md': ['12px', { lineHeight: '16px', letterSpacing: '0.75px', fontWeight: '700' }],
+        'mono-sm': ['12px', { lineHeight: '18px', letterSpacing: '0.25px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '150ms',
+        'surface-enter': '280ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,600;1,600&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Lato:wght@400;700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Red+Hat+Mono:wght@500&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+Arabic:wght@400;600;700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; }
+    [hidden] { display: none !important; }
+    html[lang="ar"] body { font-family: 'Noto Sans Arabic', 'Lato', sans-serif; }
+  </style>
+</head>
+<body class="min-h-screen bg-light-surface text-light-on-surface font-body antialiased selection:bg-soft-blush selection:text-deep-burgundy">
+
+  <!-- HEADER / NAVIGATION -->
+  <header class="sticky top-0 z-40 bg-light-surface border-b border-light-outline-variant">
+    <div class="max-w-[1240px] mx-auto px-gutter-xl h-20 flex items-center justify-between gap-gutter-lg">
+      <!-- MK Monogram & Wordmark -->
+      <a href="#home" class="inline-flex items-center gap-3 group focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary-rose rounded-sm">
+        <svg width="40" height="40" viewBox="0 0 44 44" fill="none" xmlns="http://www.w3.org/2000/svg" aria-label="MK Digital Studio Monogram" class="shrink-0">
+          <rect x="1" y="1" width="42" height="42" rx="4" stroke="#481B37" stroke-width="1.5" fill="#FFF8FB"></rect>
+          <path d="M10 31V13L18 24L26 13V31" stroke="#481B37" stroke-width="2.4" stroke-linecap="square" stroke-linejoin="miter"></path>
+          <path d="M26 22L34 13" stroke="#C65387" stroke-width="2.4" stroke-linecap="square"></path>
+          <path d="M27.5 20.5L34.5 31" stroke="#481B37" stroke-width="2.4" stroke-linecap="square"></path>
+          <circle cx="34" cy="13" r="1.75" fill="#C65387"></circle>
+        </svg>
+        <div class="flex flex-col">
+          <span class="font-headline text-headline-sm text-deep-burgundy tracking-tight leading-none">MK DIGITAL STUDIO</span>
+          <span data-i18n="brand.location" class="font-mono text-mono-sm text-light-on-surface-variant leading-none mt-1">Tunisia &amp; Worldwide</span>
+        </div>
+      </a>
+
+      <!-- Primary Nav -->
+      <nav aria-label="Primary Navigation" class="flex items-center gap-gutter-xl">
+        <a href="#home" data-i18n="nav.home" class="font-label text-label-lg text-deep-burgundy hover:text-deep-burgundy transition-colors duration-state-change">Home</a>
+        <a href="#services" data-i18n="nav.services" class="font-label text-label-lg text-light-on-surface hover:text-deep-burgundy transition-colors duration-state-change">Services</a>
+        <a href="#work" data-i18n="nav.work" class="font-label text-label-lg text-light-on-surface hover:text-deep-burgundy transition-colors duration-state-change">Our Work</a>
+        <a href="#about" data-i18n="nav.about" class="font-label text-label-lg text-light-on-surface hover:text-deep-burgundy transition-colors duration-state-change">About</a>
+        <a href="#contact" data-i18n="nav.contact" class="font-label text-label-lg text-light-on-surface hover:text-deep-burgundy transition-colors duration-state-change">Contact</a>
+      </nav>
+
+      <!-- Language Selector + Primary CTA -->
+      <div class="flex items-center gap-gutter-md">
+        <div class="inline-flex items-center border border-light-outline-variant rounded-sm bg-light-surface-container-low p-0.5" role="group" aria-label="Language selector">
+          <button type="button" data-lang-btn="en" onclick="setLanguage(&#39;en&#39;)" class="px-2.5 py-1 rounded-sm bg-deep-burgundy text-light-on-primary font-mono text-mono-sm transition-colors duration-state-change">EN</button>
+          <button type="button" data-lang-btn="fr" onclick="setLanguage(&#39;fr&#39;)" class="px-2.5 py-1 rounded-sm text-light-on-surface-variant hover:text-deep-burgundy font-mono text-mono-sm transition-colors duration-state-change">FR</button>
+          <button type="button" data-lang-btn="ar" onclick="setLanguage(&#39;ar&#39;)" class="px-2.5 py-1 rounded-sm text-light-on-surface-variant hover:text-deep-burgundy font-mono text-mono-sm transition-colors duration-state-change">AR</button>
+        </div>
+        <a href="#contact" data-component-id="button-primary" data-component-type="button" data-component-variant="primary" class="inline-flex items-center justify-center gap-gutter-sm px-gutter-lg py-3 rounded-sm bg-deep-burgundy text-light-on-primary font-label text-label-lg hover:bg-dark-charcoal focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary-rose focus-visible:ring-offset-2 focus-visible:ring-offset-warm-ivory transition-colors duration-state-change ease-state-change whitespace-nowrap">
+          <span data-i18n="cta.start" data-design-text-token="label-lg">Start a Project</span>
+        </a>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- HERO SECTION -->
+    <section id="home" class="border-b border-light-outline-variant">
+      <div class="max-w-[1240px] mx-auto px-gutter-xl py-section-lg grid grid-cols-12 gap-gutter-xl items-center">
+        <!-- Left Editorial Copy -->
+        <div class="col-span-6 flex flex-col gap-gutter-lg">
+          <div class="inline-flex items-center gap-gutter-sm">
+            <span class="w-6 h-px bg-primary-rose"></span>
+            <span data-i18n="hero.label" class="font-mono text-mono-sm text-deep-burgundy uppercase tracking-wider">Independent Digital Solutions Studio · Tunisia &amp; Worldwide</span>
+          </div>
+
+          <h1 data-i18n="hero.title" class="font-display text-display-lg text-deep-burgundy text-balance">
+            Your ideas deserve more than just an idea.
+          </h1>
+
+          <p data-i18n="hero.subtitle" class="font-body text-headline-sm text-dark-charcoal text-pretty">
+            We design, build and deliver digital solutions that help businesses work smarter and grow.
+          </p>
+
+          <p data-i18n="hero.desc" class="font-body text-body-lg text-light-on-surface-variant max-w-prose text-pretty">
+            From professional websites to business intelligence and custom digital platforms, we turn complex challenges into practical solutions.
+          </p>
+
+          <div class="flex flex-wrap items-center gap-gutter-md pt-gutter-xs">
+            <a href="#contact" data-component-id="button-primary" data-component-type="button" data-component-variant="primary" class="inline-flex items-center justify-center gap-gutter-sm px-gutter-lg py-3.5 rounded-sm bg-deep-burgundy text-light-on-primary font-label text-label-lg hover:bg-dark-charcoal focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary-rose focus-visible:ring-offset-2 focus-visible:ring-offset-warm-ivory transition-colors duration-state-change ease-state-change">
+              <span data-i18n="cta.start" data-design-text-token="label-lg">Start a Project</span>
+              <span class="material-symbols-outlined text-lg" aria-hidden="true">arrow_forward</span>
+            </a>
+
+            <a href="#work" data-component-id="button-secondary" data-component-type="button" data-component-variant="secondary" class="inline-flex items-center justify-center gap-gutter-sm px-gutter-lg py-3.5 rounded-sm bg-transparent border border-deep-burgundy text-deep-burgundy font-label text-label-lg hover:bg-soft-blush focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary-rose focus-visible:ring-offset-2 focus-visible:ring-offset-warm-ivory transition-colors duration-state-change ease-state-change">
+              <span data-i18n="cta.explore" data-design-text-token="label-lg">Explore Our Work</span>
+            </a>
+          </div>
+
+          <p class="font-body text-body-sm text-light-on-surface-variant border-t border-light-outline-variant pt-gutter-md">
+            <strong data-i18n="hero.tagline" class="text-deep-burgundy">We turn ideas into digital solutions.</strong> <span data-i18n="hero.support">Web development, business intelligence, and practical digital solutions designed to help businesses grow.</span>
+          </p>
+        </div>
+
+        <!-- Right Visual Composition (Website + Analytics + Software Interface) -->
+        <div class="col-span-6 relative">
+          <div class="p-gutter-lg rounded-md bg-soft-blush border border-light-outline-variant">
+            <div class="grid grid-cols-12 gap-gutter-md">
+              <!-- Layer 1: Website Mockup -->
+              <div class="col-span-12 rounded-sm bg-light-surface-container-low border border-light-outline-variant p-gutter-md shadow-[0_8px_24px_rgba(72,27,55,0.06)]">
+                <div class="flex items-center justify-between border-b border-light-outline-variant pb-2 mb-3">
+                  <div class="flex items-center gap-1.5">
+                    <span class="w-2 h-2 rounded-full bg-deep-burgundy"></span>
+                    <span class="w-2 h-2 rounded-full bg-primary-rose"></span>
+                    <span class="w-2 h-2 rounded-full bg-dusty-pink"></span>
+                  </div>
+                  <span class="font-mono text-mono-sm text-light-on-surface-variant">Web Platform · Live Architecture</span>
+                </div>
+                <div class="grid grid-cols-12 gap-gutter-md items-center">
+                  <div class="col-span-7 flex flex-col gap-2">
+                    <span class="font-mono text-mono-sm text-deep-burgundy">01 / WEB &amp; COMMERCE</span>
+                    <p class="font-headline text-headline-md text-deep-burgundy leading-tight">Conversion-focused digital storefront</p>
+                    <div class="flex items-center gap-2 pt-1">
+                      <span class="px-2 py-0.5 rounded-sm bg-deep-burgundy text-light-on-primary font-mono text-mono-sm">React</span>
+                      <span class="px-2 py-0.5 rounded-sm bg-soft-blush text-deep-burgundy font-mono text-mono-sm">TypeScript</span>
+                    </div>
+                  </div>
+                  <div class="col-span-5 rounded-sm bg-deep-burgundy p-3 text-light-on-primary flex flex-col justify-between min-h-[104px]">
+                    <span class="font-mono text-mono-sm text-dusty-pink">UPTIME</span>
+                    <span class="font-headline text-headline-lg tabular-nums">99.9%</span>
+                    <span class="font-body text-body-sm text-soft-blush">Responsive Web</span>
+                  </div>
+                </div>
+              </div>
+
+              <!-- Layer 2: Analytics Dashboard -->
+              <div class="col-span-7 rounded-sm bg-light-surface-container-low border border-light-outline-variant p-gutter-md shadow-[0_8px_24px_rgba(72,27,55,0.06)] flex flex-col justify-between gap-3">
+                <div class="flex items-center justify-between">
+                  <span class="font-mono text-mono-sm text-deep-burgundy">BI &amp; ANALYTICS</span>
+                  <span class="font-mono text-mono-sm text-success">SQL · Power BI</span>
+                </div>
+                <div class="flex items-end gap-2 h-20 pt-2">
+                  <div class="flex-1 bg-soft-blush rounded-sm h-[42%]"></div>
+                  <div class="flex-1 bg-dusty-pink rounded-sm h-[64%]"></div>
+                  <div class="flex-1 bg-primary-rose rounded-sm h-[52%]"></div>
+                  <div class="flex-1 bg-deep-burgundy rounded-sm h-[88%]"></div>
+                  <div class="flex-1 bg-primary-rose rounded-sm h-[74%]"></div>
+                  <div class="flex-1 bg-deep-burgundy rounded-sm h-[96%]"></div>
+                </div>
+                <div class="flex items-center justify-between border-t border-light-outline-variant pt-2">
+                  <span class="font-body text-body-sm text-light-on-surface-variant">Monthly Revenue</span>
+                  <span class="font-mono text-mono-sm text-deep-burgundy tabular-nums">+24.6% QoQ</span>
+                </div>
+              </div>
+
+              <!-- Layer 3: Software Application Interface -->
+              <div class="col-span-5 rounded-sm bg-deep-burgundy text-light-on-primary p-gutter-md flex flex-col justify-between gap-3">
+                <div class="flex items-center justify-between">
+                  <span class="font-mono text-mono-sm text-dusty-pink">AUTOMATION</span>
+                  <span class="material-symbols-outlined text-base text-deep-burgundy" aria-hidden="true">bolt</span>
+                </div>
+                <div class="flex flex-col gap-2">
+                  <div class="flex items-center justify-between text-body-sm border-b border-primary-rose/30 pb-1.5">
+                    <span class="text-soft-blush">API Sync</span>
+                    <span class="font-mono text-mono-sm text-dusty-pink">Active</span>
+                  </div>
+                  <div class="flex items-center justify-between text-body-sm border-b border-primary-rose/30 pb-1.5">
+                    <span class="text-soft-blush">Inventory</span>
+                    <span class="font-mono text-mono-sm text-dusty-pink">1,240 SKU</span>
+                  </div>
+                  <div class="flex items-center justify-between text-body-sm">
+                    <span class="text-soft-blush">AI Workflow</span>
+                    <span class="font-mono text-mono-sm text-dusty-pink">Ready</span>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SERVICES SECTION -->
+    <section id="services" class="py-section-lg border-b border-light-outline-variant bg-light-surface-container-low">
+      <div class="max-w-[1240px] mx-auto px-gutter-xl flex flex-col gap-gutter-xl">
+        <div class="grid grid-cols-12 gap-gutter-lg items-end">
+          <div class="col-span-7 flex flex-col gap-gutter-sm">
+            <span data-i18n="services.eyebrow" class="font-mono text-mono-sm text-deep-burgundy uppercase tracking-wider">Studio Capabilities</span>
+            <h2 data-i18n="services.title" class="font-display text-display-md text-deep-burgundy">What can we build for you?</h2>
+          </div>
+          <div class="col-span-5">
+            <p data-i18n="services.intro" class="font-body text-body-lg text-light-on-surface-variant text-pretty">
+              Every business has different challenges. We create digital solutions around your actual needs.
+            </p>
+          </div>
+        </div>
+
+        <!-- 4 Service Cards (2x2 Grid) -->
+        <div class="grid grid-cols-2 gap-gutter-lg items-stretch">
+          <!-- Service 01 -->
+          <article data-component-id="card-action" data-component-type="card" data-component-variant="action" class="h-full flex flex-col justify-between gap-gutter-lg p-gutter-lg rounded-md bg-light-surface border border-light-outline-variant hover:border-primary-rose transition-colors duration-state-change">
+            <div class="flex flex-col gap-gutter-md">
+              <div class="flex items-center justify-between">
+                <span class="font-mono text-mono-sm text-deep-burgundy">SERVICE 01</span>
+                <span class="material-symbols-outlined text-deep-burgundy text-xl" aria-hidden="true">web</span>
+              </div>
+              <h3 data-design-text-token="headline-lg" class="font-headline text-headline-lg text-deep-burgundy">Web Development</h3>
+              <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant">
+                Professional websites and web applications that help businesses establish their online presence and serve their customers.
+              </p>
+
+              <!-- Service 01 Visual Mockup -->
+              <div class="rounded-sm bg-soft-blush border border-light-outline-variant p-gutter-md flex flex-col gap-2">
+                <div class="flex items-center justify-between border-b border-light-outline-variant pb-1.5">
+                  <span class="font-mono text-mono-sm text-deep-burgundy">Responsive Storefront</span>
+                  <span class="font-mono text-mono-sm text-deep-burgundy">Desktop · Mobile</span>
+                </div>
+                <div class="grid grid-cols-3 gap-2">
+                  <div class="col-span-2 bg-light-surface-container-low rounded-sm p-2.5 border border-light-outline-variant">
+                    <div class="w-12 h-1.5 bg-primary-rose rounded-full mb-2"></div>
+                    <div class="w-full h-2 bg-deep-burgundy/20 rounded-sm mb-1.5"></div>
+                    <div class="w-3/4 h-2 bg-deep-burgundy/10 rounded-sm"></div>
+                  </div>
+                  <div class="col-span-1 bg-deep-burgundy rounded-sm p-2.5 text-light-on-primary flex flex-col justify-between">
+                    <span class="font-mono text-mono-sm text-dusty-pink">CTA</span>
+                    <span class="font-label text-label-md">Book Now</span>
+                  </div>
+                </div>
+              </div>
+
+              <ul class="grid grid-cols-2 gap-x-gutter-md gap-y-1.5 pt-1 font-body text-body-sm text-light-on-surface">
+                <li class="flex items-center gap-2"><span class="w-1.5 h-1.5 rounded-full bg-primary-rose"></span>Business websites</li>
+                <li class="flex items-center gap-2"><span class="w-1.5 h-1.5 rounded-full bg-primary-rose"></span>Landing pages</li>
+                <li class="flex items-center gap-2"><span class="w-1.5 h-1.5 rounded-full bg-primary-rose"></span>E-commerce</li>
+                <li class="flex items-center gap-2"><span class="w-1.5 h-1.5 rounded-full bg-primary-rose"></span>Custom web applications</li>
+                <li class="flex items-center gap-2 col-span-2"><span class="w-1.5 h-1.5 rounded-full bg-primary-rose"></span>Responsive website development</li>
+              </ul>
+            </div>
+
+            <footer class="pt-gutter-md border-t border-light-outline-variant">
+              <a href="#contact" class="inline-flex items-center gap-gutter-xs font-label text-label-lg text-deep-burgundy hover:text-deep-burgundy transition-colors duration-state-change">
+                <span data-design-text-token="label-lg">Discuss Your Project</span>
+                <span class="material-symbols-outlined text-base" aria-hidden="true">arrow_forward</span>
+              </a>
+            </footer>
+          </article>
+
+          <!-- Service 02 -->
+          <article data-component-id="card-action" data-component-type="card" data-component-variant="action" class="h-full flex flex-col justify-between gap-gutter-lg p-gutter-lg rounded-md bg-light-surface border border-light-outline-variant hover:border-primary-rose transition-colors duration-state-change">
+            <div class="flex flex-col gap-gutter-md">
+              <div class="flex items-center justify-between">
+                <span class="font-mono text-mono-sm text-deep-burgundy">SERVICE 02</span>
+                <span class="material-symbols-outlined text-deep-burgundy text-xl" aria-hidden="true">bar_chart</span>
+              </div>
+              <h3 data-design-text-token="headline-lg" class="font-headline text-headline-lg text-deep-burgundy">Data &amp; Business Intelligence</h3>
+              <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant">
+                Turn scattered business data into clear insights that support better decisions.
+              </p>
+
+              <!-- Service 02 Visual Mockup -->
+              <div class="rounded-sm bg-soft-blush border border-light-outline-variant p-gutter-md flex flex-col gap-2">
+                <div class="flex items-center justify-between border-b border-light-outline-variant pb-1.5">
+                  <span class="font-mono text-mono-sm text-deep-burgundy">Executive KPI View</span>
+                  <span class="font-mono text-mono-sm text-success">Power BI · SQL</span>
+                </div>
+                <div class="grid grid-cols-3 gap-2">
+                  <div class="bg-light-surface-container-low rounded-sm p-2 border border-light-outline-variant">
+                    <span class="font-mono text-mono-sm text-light-on-surface-variant block">Margin</span>
+                    <span class="font-headline text-headline-md text-deep-burgundy tabular-nums">31.4%</span>
+                  </div>
+                  <div class="bg-light-surface-container-low rounded-sm p-2 border border-light-outline-variant">
+                    <span class="font-mono text-mono-sm text-light-on-surface-variant block">Retention</span>
+                    <span class="font-headline text-headline-md text-deep-burgundy tabular-nums">84.2%</span>
+                  </div>
+                  <div class="bg-light-surface-container-low rounded-sm p-2 border border-light-outline-variant flex items-end gap-1 h-full">
+                    <span class="flex-1 bg-dusty-pink h-4 rounded-sm"></span>
+                    <span class="flex-1 bg-primary-rose h-7 rounded-sm"></span>
+                    <span class="flex-1 bg-deep-burgundy h-10 rounded-sm"></span>
+                  </div>
+                </div>
+              </div>
+
+              <ul class="grid grid-cols-2 gap-x-gutter-md gap-y-1.5 pt-1 font-body text-body-sm text-light-on-surface">
+                <li class="flex items-center gap-2"><span class="w-1.5 h-1.5 rounded-full bg-primary-rose"></span>Power BI dashboards</li>
+                <li class="flex items-center gap-2"><span class="w-1.5 h-1.5 rounded-full bg-primary-rose"></span>Data cleaning &amp; transformation</li>
+                <li class="flex items-center gap-2"><span class="w-1.5 h-1.5 rounded-full bg-primary-rose"></span>Business reporting</li>
+                <li class="flex items-center gap-2"><span class="w-1.5 h-1.5 rounded-full bg-primary-rose"></span>Data visualization</li>
+                <li class="flex items-center gap-2 col-span-2"><span class="w-1.5 h-1.5 rounded-full bg-primary-rose"></span>SQL and database analysis</li>
+              </ul>
+            </div>
+
+            <footer class="pt-gutter-md border-t border-light-outline-variant">
+              <a href="#contact" class="inline-flex items-center gap-gutter-xs font-label text-label-lg text-deep-burgundy hover:text-deep-burgundy transition-colors duration-state-change">
+                <span data-design-text-token="label-lg">Discuss Your Project</span>
+                <span class="material-symbols-outlined text-base" aria-hidden="true">arrow_forward</span>
+              </a>
+            </footer>
+          </article>
+
+          <!-- Service 03 -->
+          <article data-component-id="card-action" data-component-type="card" data-component-variant="action" class="h-full flex flex-col justify-between gap-gutter-lg p-gutter-lg rounded-md bg-light-surface border border-light-outline-variant hover:border-primary-rose transition-colors duration-state-change">
+            <div class="flex flex-col gap-gutter-md">
+              <div class="flex items-center justify-between">
+                <span class="font-mono text-mono-sm text-deep-burgundy">SERVICE 03</span>
+                <span class="material-symbols-outlined text-deep-burgundy text-xl" aria-hidden="true">inventory_2</span>
+              </div>
+              <h3 data-design-text-token="headline-lg" class="font-headline text-headline-lg text-deep-burgundy">Digital Business Solutions</h3>
+              <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant">
+                Make everyday business operations simpler with custom digital tools.
+              </p>
+
+              <!-- Service 03 Visual Mockup -->
+              <div class="rounded-sm bg-soft-blush border border-light-outline-variant p-gutter-md flex flex-col gap-2">
+                <div class="flex items-center justify-between border-b border-light-outline-variant pb-1.5">
+                  <span class="font-mono text-mono-sm text-deep-burgundy">Operations Console</span>
+                  <span class="font-mono text-mono-sm text-deep-burgundy">Orders &amp; Stock</span>
+                </div>
+                <div class="bg-light-surface-container-low rounded-sm border border-light-outline-variant divide-y divide-light-outline-variant font-mono text-mono-sm">
+                  <div class="px-2.5 py-1.5 flex items-center justify-between">
+                    <span class="text-deep-burgundy">#ORD-4082 · Tunis</span>
+                    <span class="text-success">Paid</span>
+                  </div>
+                  <div class="px-2.5 py-1.5 flex items-center justify-between">
+                    <span class="text-deep-burgundy">#ORD-4083 · Sfax</span>
+                    <span class="text-deep-burgundy">Processing</span>
+                  </div>
+                </div>
+              </div>
+
+              <ul class="grid grid-cols-2 gap-x-gutter-md gap-y-1.5 pt-1 font-body text-body-sm text-light-on-surface">
+                <li class="flex items-center gap-2"><span class="w-1.5 h-1.5 rounded-full bg-primary-rose"></span>Inventory management</li>
+                <li class="flex items-center gap-2"><span class="w-1.5 h-1.5 rounded-full bg-primary-rose"></span>Sales &amp; customer management</li>
+                <li class="flex items-center gap-2"><span class="w-1.5 h-1.5 rounded-full bg-primary-rose"></span>Database-driven platforms</li>
+                <li class="flex items-center gap-2"><span class="w-1.5 h-1.5 rounded-full bg-primary-rose"></span>Business management systems</li>
+                <li class="flex items-center gap-2 col-span-2"><span class="w-1.5 h-1.5 rounded-full bg-primary-rose"></span>Process digitalization</li>
+              </ul>
+            </div>
+
+            <footer class="pt-gutter-md border-t border-light-outline-variant">
+              <a href="#contact" class="inline-flex items-center gap-gutter-xs font-label text-label-lg text-deep-burgundy hover:text-deep-burgundy transition-colors duration-state-change">
+                <span data-design-text-token="label-lg">Discuss Your Project</span>
+                <span class="material-symbols-outlined text-base" aria-hidden="true">arrow_forward</span>
+              </a>
+            </footer>
+          </article>
+
+          <!-- Service 04 -->
+          <article data-component-id="card-action" data-component-type="card" data-component-variant="action" class="h-full flex flex-col justify-between gap-gutter-lg p-gutter-lg rounded-md bg-light-surface border border-light-outline-variant hover:border-primary-rose transition-colors duration-state-change">
+            <div class="flex flex-col gap-gutter-md">
+              <div class="flex items-center justify-between">
+                <span class="font-mono text-mono-sm text-deep-burgundy">SERVICE 04</span>
+                <span class="material-symbols-outlined text-deep-burgundy text-xl" aria-hidden="true">auto_awesome</span>
+              </div>
+              <h3 data-design-text-token="headline-lg" class="font-headline text-headline-lg text-deep-burgundy">Automation &amp; AI</h3>
+              <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant">
+                Use practical automation and intelligent technology to reduce repetitive work and improve workflows.
+              </p>
+
+              <!-- Service 04 Visual Mockup -->
+              <div class="rounded-sm bg-soft-blush border border-light-outline-variant p-gutter-md flex flex-col gap-2">
+                <div class="flex items-center justify-between border-b border-light-outline-variant pb-1.5">
+                  <span class="font-mono text-mono-sm text-deep-burgundy">Workflow Pipeline</span>
+                  <span class="font-mono text-mono-sm text-deep-burgundy">API · LLM</span>
+                </div>
+                <div class="flex items-center justify-between gap-2">
+                  <div class="flex-1 bg-light-surface-container-low border border-light-outline-variant rounded-sm p-2 text-center font-mono text-mono-sm text-deep-burgundy">Trigger</div>
+                  <span class="material-symbols-outlined text-deep-burgundy text-base" aria-hidden="true">arrow_forward</span>
+                  <div class="flex-1 bg-deep-burgundy text-light-on-primary rounded-sm p-2 text-center font-mono text-mono-sm">AI Parse</div>
+                  <span class="material-symbols-outlined text-deep-burgundy text-base" aria-hidden="true">arrow_forward</span>
+                  <div class="flex-1 bg-light-surface-container-low border border-light-outline-variant rounded-sm p-2 text-center font-mono text-mono-sm text-deep-burgundy">Deliver</div>
+                </div>
+              </div>
+
+              <ul class="grid grid-cols-2 gap-x-gutter-md gap-y-1.5 pt-1 font-body text-body-sm text-light-on-surface">
+                <li class="flex items-center gap-2"><span class="w-1.5 h-1.5 rounded-full bg-primary-rose"></span>Workflow automation</li>
+                <li class="flex items-center gap-2"><span class="w-1.5 h-1.5 rounded-full bg-primary-rose"></span>API integrations</li>
+                <li class="flex items-center gap-2"><span class="w-1.5 h-1.5 rounded-full bg-primary-rose"></span>AI-powered features</li>
+                <li class="flex items-center gap-2"><span class="w-1.5 h-1.5 rounded-full bg-primary-rose"></span>Custom automation tools</li>
+              </ul>
+            </div>
+
+            <footer class="pt-gutter-md border-t border-light-outline-variant">
+              <a href="#contact" class="inline-flex items-center gap-gutter-xs font-label text-label-lg text-deep-burgundy hover:text-deep-burgundy transition-colors duration-state-change">
+                <span data-design-text-token="label-lg">Discuss Your Project</span>
+                <span class="material-symbols-outlined text-base" aria-hidden="true">arrow_forward</span>
+              </a>
+            </footer>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- SELECTED WORK — OUR PROJECTS -->
+    <section id="work" class="py-section-lg border-b border-light-outline-variant">
+      <div class="max-w-[1240px] mx-auto px-gutter-xl flex flex-col gap-gutter-xl">
+        <div class="grid grid-cols-12 gap-gutter-lg items-end">
+          <div class="col-span-7 flex flex-col gap-gutter-sm">
+            <span data-i18n="work.eyebrow" class="font-mono text-mono-sm text-deep-burgundy uppercase tracking-wider">Selected Work · Founder-Built Projects</span>
+            <h2 data-i18n="work.title" class="font-display text-display-md text-deep-burgundy">Real ideas. Practical solutions.</h2>
+          </div>
+          <div class="col-span-5 flex flex-col gap-2">
+            <p data-i18n="work.desc" class="font-body text-body-lg text-light-on-surface-variant text-pretty">
+              A selection of digital products, platforms and analytical projects developed by MK Digital Studio&#39;s founder.
+            </p>
+            <p class="font-mono text-mono-sm text-deep-burgundy">
+              Note: Visuals below are clearly marked interface mockups representing founder-developed platforms &amp; demonstrations.
+            </p>
+          </div>
+        </div>
+
+        <!-- 4 Case Study Cards -->
+        <div class="grid grid-cols-2 gap-gutter-lg items-stretch">
+          <!-- Project 01: Souqi -->
+          <article data-component-id="card-action" data-component-type="card" data-component-variant="action" class="h-full flex flex-col justify-between gap-gutter-lg p-gutter-lg rounded-md bg-light-surface-container-low border border-light-outline-variant hover:border-deep-burgundy transition-colors duration-state-change">
+            <div class="flex flex-col gap-gutter-md">
+              <div class="flex items-center justify-between gap-2">
+                <span class="font-mono text-mono-sm text-light-on-surface-variant">PROJECT 01 · BUSINESS MANAGEMENT PLATFORM</span>
+                <span data-component-id="badge-status-dev" data-component-type="badge" data-component-variant="status" role="status" class="inline-flex items-center px-2.5 py-1 rounded-sm bg-soft-blush border border-dusty-pink text-deep-burgundy font-mono text-mono-sm">
+                  <span data-design-text-token="mono-sm">In Development</span>
+                </span>
+              </div>
+
+              <h3 data-design-text-token="headline-lg" class="font-headline text-headline-lg text-deep-burgundy">Souqi</h3>
+
+              <!-- Souqi Interface Mockup -->
+              <div class="rounded-sm bg-light-surface border border-light-outline-variant p-gutter-md flex flex-col gap-3">
+                <div class="flex items-center justify-between">
+                  <span class="font-mono text-mono-sm text-deep-burgundy">MOCKUP PREVIEW · RETAIL DASHBOARD</span>
+                  <span class="font-mono text-mono-sm text-deep-burgundy tabular-nums">14,820 TND</span>
+                </div>
+                <div class="grid grid-cols-3 gap-2 font-mono text-mono-sm">
+                  <div class="p-2 rounded-sm bg-soft-blush text-deep-burgundy">
+                    <span class="block text-light-on-surface-variant">Orders</span>
+                    <span class="font-bold tabular-nums">318</span>
+                  </div>
+                  <div class="p-2 rounded-sm bg-soft-blush text-deep-burgundy">
+                    <span class="block text-light-on-surface-variant">Low Stock</span>
+                    <span class="font-bold tabular-nums">6 SKUs</span>
+                  </div>
+                  <div class="p-2 rounded-sm bg-soft-blush text-deep-burgundy">
+                    <span class="block text-light-on-surface-variant">Payments</span>
+                    <span class="font-bold tabular-nums">94%</span>
+                  </div>
+                </div>
+                <div class="border-t border-light-outline-variant pt-2 flex items-center justify-between font-mono text-mono-sm text-light-on-surface-variant">
+                  <span>Olive Oil 1L · Stock: 42</span>
+                  <span class="text-success">In Stock</span>
+                </div>
+              </div>
+
+              <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface">
+                A Tunisia-first shop management platform designed to help businesses manage their products, inventory, customers, orders, payments and reporting in one place.
+              </p>
+
+              <div class="flex flex-wrap gap-1.5">
+                <span class="px-2 py-0.5 rounded-sm bg-soft-blush text-deep-burgundy font-mono text-mono-sm">React</span>
+                <span class="px-2 py-0.5 rounded-sm bg-soft-blush text-deep-burgundy font-mono text-mono-sm">TypeScript</span>
+                <span class="px-2 py-0.5 rounded-sm bg-soft-blush text-deep-burgundy font-mono text-mono-sm">FastAPI</span>
+                <span class="px-2 py-0.5 rounded-sm bg-soft-blush text-deep-burgundy font-mono text-mono-sm">PostgreSQL</span>
+                <span class="px-2 py-0.5 rounded-sm bg-soft-blush text-deep-burgundy font-mono text-mono-sm">Docker</span>
+              </div>
+            </div>
+
+            <footer class="pt-gutter-md border-t border-light-outline-variant flex items-center justify-between">
+              <a href="#contact" class="font-label text-label-lg text-deep-burgundy hover:text-deep-burgundy inline-flex items-center gap-1.5 transition-colors duration-state-change">
+                <span data-design-text-token="label-lg">View Case Study</span>
+                <span class="material-symbols-outlined text-base" aria-hidden="true">arrow_outward</span>
+              </a>
+              <a href="https://github.com/malak-kh-afk/malak-kh-afk" target="_blank" rel="noopener noreferrer" class="font-mono text-mono-sm text-light-on-surface-variant hover:text-deep-burgundy inline-flex items-center gap-1 transition-colors duration-state-change">
+                <span>GitHub</span>
+                <span class="material-symbols-outlined text-sm" aria-hidden="true">open_in_new</span>
+              </a>
+            </footer>
+          </article>
+
+          <!-- Project 02: EcoTrack -->
+          <article data-component-id="card-action" data-component-type="card" data-component-variant="action" class="h-full flex flex-col justify-between gap-gutter-lg p-gutter-lg rounded-md bg-light-surface-container-low border border-light-outline-variant hover:border-deep-burgundy transition-colors duration-state-change">
+            <div class="flex flex-col gap-gutter-md">
+              <div class="flex items-center justify-between gap-2">
+                <span class="font-mono text-mono-sm text-light-on-surface-variant">PROJECT 02 · ENVIRONMENTAL DATA PLATFORM</span>
+                <span data-component-id="badge-status-dev" data-component-type="badge" data-component-variant="status" role="status" class="inline-flex items-center px-2.5 py-1 rounded-sm bg-soft-blush border border-dusty-pink text-deep-burgundy font-mono text-mono-sm">
+                  <span data-design-text-token="mono-sm">In Development</span>
+                </span>
+              </div>
+
+              <h3 data-design-text-token="headline-lg" class="font-headline text-headline-lg text-deep-burgundy">EcoTrack</h3>
+
+              <!-- EcoTrack Interface Mockup -->
+              <div class="rounded-sm bg-light-surface border border-light-outline-variant p-gutter-md flex flex-col gap-3">
+                <div class="flex items-center justify-between">
+                  <span class="font-mono text-mono-sm text-deep-burgundy">MOCKUP PREVIEW · DATASET &amp; REPORTING</span>
+                  <span class="font-mono text-mono-sm text-success">Open Data</span>
+                </div>
+                <div class="grid grid-cols-2 gap-2 font-mono text-mono-sm">
+                  <div class="p-2 rounded-sm bg-soft-blush text-deep-burgundy">
+                    <span class="block text-light-on-surface-variant">Air Quality Index</span>
+                    <span class="font-bold tabular-nums">42 · Good</span>
+                  </div>
+                  <div class="p-2 rounded-sm bg-soft-blush text-deep-burgundy">
+                    <span class="block text-light-on-surface-variant">Reports Logged</span>
+                    <span class="font-bold tabular-nums">128 Issues</span>
+                  </div>
+                </div>
+                <div class="border-t border-light-outline-variant pt-2 flex items-center justify-between font-mono text-mono-sm text-light-on-surface-variant">
+                  <span>Region: Bizerte Coastline</span>
+                  <span class="text-deep-burgundy">Verified Dataset</span>
+                </div>
+              </div>
+
+              <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface">
+                An environmental data exploration and reporting platform where users can explore datasets and report environmental problems.
+              </p>
+
+              <div class="flex flex-wrap gap-1.5">
+                <span class="px-2 py-0.5 rounded-sm bg-soft-blush text-deep-burgundy font-mono text-mono-sm">PHP</span>
+                <span class="px-2 py-0.5 rounded-sm bg-soft-blush text-deep-burgundy font-mono text-mono-sm">MySQL</span>
+                <span class="px-2 py-0.5 rounded-sm bg-soft-blush text-deep-burgundy font-mono text-mono-sm">HTML</span>
+                <span class="px-2 py-0.5 rounded-sm bg-soft-blush text-deep-burgundy font-mono text-mono-sm">CSS</span>
+              </div>
+            </div>
+
+            <footer class="pt-gutter-md border-t border-light-outline-variant flex items-center justify-between">
+              <a href="#contact" class="font-label text-label-lg text-deep-burgundy hover:text-deep-burgundy inline-flex items-center gap-1.5 transition-colors duration-state-change">
+                <span data-design-text-token="label-lg">View Case Study</span>
+                <span class="material-symbols-outlined text-base" aria-hidden="true">arrow_outward</span>
+              </a>
+              <a href="https://github.com/malak-kh-afk/malak-kh-afk" target="_blank" rel="noopener noreferrer" class="font-mono text-mono-sm text-light-on-surface-variant hover:text-deep-burgundy inline-flex items-center gap-1 transition-colors duration-state-change">
+                <span>GitHub</span>
+                <span class="material-symbols-outlined text-sm" aria-hidden="true">open_in_new</span>
+              </a>
+            </footer>
+          </article>
+
+          <!-- Project 03: CloudForge -->
+          <article data-component-id="card-action" data-component-type="card" data-component-variant="action" class="h-full flex flex-col justify-between gap-gutter-lg p-gutter-lg rounded-md bg-light-surface-container-low border border-light-outline-variant hover:border-deep-burgundy transition-colors duration-state-change">
+            <div class="flex flex-col gap-gutter-md">
+              <div class="flex items-center justify-between gap-2">
+                <span class="font-mono text-mono-sm text-light-on-surface-variant">PROJECT 03 · AI &amp; INFRASTRUCTURE AUTOMATION</span>
+                <span data-component-id="badge-status-completed" data-component-type="badge" data-component-variant="success" role="status" class="inline-flex items-center px-2.5 py-1 rounded-sm bg-success text-on-success font-mono text-mono-sm">
+                  <span data-design-text-token="mono-sm">Completed</span>
+                </span>
+              </div>
+
+              <h3 data-design-text-token="headline-lg" class="font-headline text-headline-lg text-deep-burgundy">CloudForge</h3>
+
+              <!-- CloudForge Interface Mockup -->
+              <div class="rounded-sm bg-deep-burgundy text-light-on-primary p-gutter-md flex flex-col gap-3">
+                <div class="flex items-center justify-between">
+                  <span class="font-mono text-mono-sm text-dusty-pink">MOCKUP PREVIEW · AI PROVISIONING</span>
+                  <span class="font-mono text-mono-sm text-soft-blush">Ollama + Terraform</span>
+                </div>
+                <div class="rounded-sm bg-dark-charcoal p-2.5 font-mono text-mono-sm text-soft-blush">
+                  &gt; &#34;Provision 2 OpenShift worker nodes on vSphere&#34;
+                </div>
+                <div class="flex items-center justify-between font-mono text-mono-sm text-dusty-pink">
+                  <span>Plan Validated · 4 Resources</span>
+                  <span>Deploy Ready</span>
+                </div>
+              </div>
+
+              <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface">
+                An intelligent infrastructure automation platform that transforms natural-language requests into infrastructure provisioning workflows.
+              </p>
+
+              <div class="flex flex-wrap gap-1.5">
+                <span class="px-2 py-0.5 rounded-sm bg-soft-blush text-deep-burgundy font-mono text-mono-sm">Python</span>
+                <span class="px-2 py-0.5 rounded-sm bg-soft-blush text-deep-burgundy font-mono text-mono-sm">React</span>
+                <span class="px-2 py-0.5 rounded-sm bg-soft-blush text-deep-burgundy font-mono text-mono-sm">FastAPI</span>
+                <span class="px-2 py-0.5 rounded-sm bg-soft-blush text-deep-burgundy font-mono text-mono-sm">Ollama</span>
+                <span class="px-2 py-0.5 rounded-sm bg-soft-blush text-deep-burgundy font-mono text-mono-sm">Terraform</span>
+                <span class="px-2 py-0.5 rounded-sm bg-soft-blush text-deep-burgundy font-mono text-mono-sm">vSphere</span>
+                <span class="px-2 py-0.5 rounded-sm bg-soft-blush text-deep-burgundy font-mono text-mono-sm">OpenShift</span>
+              </div>
+            </div>
+
+            <footer class="pt-gutter-md border-t border-light-outline-variant flex items-center justify-between">
+              <a href="#contact" class="font-label text-label-lg text-deep-burgundy hover:text-deep-burgundy inline-flex items-center gap-1.5 transition-colors duration-state-change">
+                <span data-design-text-token="label-lg">View Case Study</span>
+                <span class="material-symbols-outlined text-base" aria-hidden="true">arrow_outward</span>
+              </a>
+              <a href="https://github.com/malak-kh-afk/malak-kh-afk" target="_blank" rel="noopener noreferrer" class="font-mono text-mono-sm text-light-on-surface-variant hover:text-deep-burgundy inline-flex items-center gap-1 transition-colors duration-state-change">
+                <span>GitHub</span>
+                <span class="material-symbols-outlined text-sm" aria-hidden="true">open_in_new</span>
+              </a>
+            </footer>
+          </article>
+
+          <!-- Project 04: Data Analytics & BI -->
+          <article data-component-id="card-action" data-component-type="card" data-component-variant="action" class="h-full flex flex-col justify-between gap-gutter-lg p-gutter-lg rounded-md bg-light-surface-container-low border border-light-outline-variant hover:border-deep-burgundy transition-colors duration-state-change">
+            <div class="flex flex-col gap-gutter-md">
+              <div class="flex items-center justify-between gap-2">
+                <span class="font-mono text-mono-sm text-light-on-surface-variant">PROJECT 04 · DATA &amp; ANALYTICS</span>
+                <span data-component-id="badge-status-completed" data-component-type="badge" data-component-variant="success" role="status" class="inline-flex items-center px-2.5 py-1 rounded-sm bg-success text-on-success font-mono text-mono-sm">
+                  <span data-design-text-token="mono-sm">Completed</span>
+                </span>
+              </div>
+
+              <h3 data-design-text-token="headline-lg" class="font-headline text-headline-lg text-deep-burgundy">Data Analytics &amp; Business Intelligence</h3>
+
+              <!-- BI Mockup -->
+              <div class="rounded-sm bg-light-surface border border-light-outline-variant p-gutter-md flex flex-col gap-2">
+                <div class="flex items-center justify-between">
+                  <span class="font-mono text-mono-sm text-deep-burgundy">MOCKUP PREVIEW · ANALYTICAL SUITE</span>
+                  <span class="font-mono text-mono-sm text-deep-burgundy">3 Studies</span>
+                </div>
+                <ul class="divide-y divide-light-outline-variant font-body text-body-sm text-deep-burgundy">
+                  <li class="py-1.5 flex items-center justify-between">
+                    <span>Student Wellbeing Analytics DWH</span>
+                    <span class="font-mono text-mono-sm text-light-on-surface-variant">Data Warehouse</span>
+                  </li>
+                  <li class="py-1.5 flex items-center justify-between">
+                    <span>Bizerte Bridge Traffic Prediction</span>
+                    <span class="font-mono text-mono-sm text-light-on-surface-variant">Forecasting</span>
+                  </li>
+                  <li class="py-1.5 flex items-center justify-between">
+                    <span>Heart Disease Clustering</span>
+                    <span class="font-mono text-mono-sm text-light-on-surface-variant">ML Clustering</span>
+                  </li>
+                </ul>
+              </div>
+
+              <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface">
+                A collection of analytical projects demonstrating data exploration, predictive modeling, data warehousing and visualization.
+              </p>
+
+              <div class="flex flex-wrap gap-1.5">
+                <span class="px-2 py-0.5 rounded-sm bg-soft-blush text-deep-burgundy font-mono text-mono-sm">Python</span>
+                <span class="px-2 py-0.5 rounded-sm bg-soft-blush text-deep-burgundy font-mono text-mono-sm">SQL</span>
+                <span class="px-2 py-0.5 rounded-sm bg-soft-blush text-deep-burgundy font-mono text-mono-sm">Power BI</span>
+                <span class="px-2 py-0.5 rounded-sm bg-soft-blush text-deep-burgundy font-mono text-mono-sm">Scikit-Learn</span>
+              </div>
+            </div>
+
+            <footer class="pt-gutter-md border-t border-light-outline-variant flex items-center justify-between">
+              <a href="#contact" class="font-label text-label-lg text-deep-burgundy hover:text-deep-burgundy inline-flex items-center gap-1.5 transition-colors duration-state-change">
+                <span data-design-text-token="label-lg">View Case Study</span>
+                <span class="material-symbols-outlined text-base" aria-hidden="true">arrow_outward</span>
+              </a>
+              <a href="https://github.com/malak-kh-afk/malak-kh-afk" target="_blank" rel="noopener noreferrer" class="font-mono text-mono-sm text-light-on-surface-variant hover:text-deep-burgundy inline-flex items-center gap-1 transition-colors duration-state-change">
+                <span>GitHub</span>
+                <span class="material-symbols-outlined text-sm" aria-hidden="true">open_in_new</span>
+              </a>
+            </footer>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- WHY WORK WITH MK DIGITAL STUDIO -->
+    <section class="py-section-lg border-b border-light-outline-variant bg-soft-blush">
+      <div class="max-w-[1240px] mx-auto px-gutter-xl grid grid-cols-12 gap-gutter-xl items-start">
+        <div class="col-span-5 flex flex-col gap-gutter-md">
+          <span class="font-mono text-mono-sm text-deep-burgundy uppercase tracking-wider">Studio Advantage</span>
+          <h2 class="font-display text-display-md text-deep-burgundy text-balance">Small studio. Thoughtful solutions.</h2>
+          <p class="font-body text-body-lg text-light-on-surface-variant text-pretty">
+            Working with an independent studio means clarity at every stage—from the first discovery call to final delivery.
+          </p>
+        </div>
+
+        <div class="col-span-7 grid grid-cols-1 divide-y divide-light-outline-variant border-t border-b border-light-outline-variant">
+          <div class="py-gutter-lg grid grid-cols-12 gap-gutter-md items-baseline">
+            <span class="col-span-2 font-mono text-mono-sm text-deep-burgundy">01</span>
+            <h3 class="col-span-4 font-headline text-headline-sm text-deep-burgundy">Direct Communication</h3>
+            <p class="col-span-6 font-body text-body-md text-light-on-surface">Clients communicate directly with the person responsible for their project.</p>
+          </div>
+          <div class="py-gutter-lg grid grid-cols-12 gap-gutter-md items-baseline">
+            <span class="col-span-2 font-mono text-mono-sm text-deep-burgundy">02</span>
+            <h3 class="col-span-4 font-headline text-headline-sm text-deep-burgundy">Tailored Solutions</h3>
+            <p class="col-span-6 font-body text-body-md text-light-on-surface">Every project starts with understanding the client&#39;s actual needs.</p>
+          </div>
+          <div class="py-gutter-lg grid grid-cols-12 gap-gutter-md items-baseline">
+            <span class="col-span-2 font-mono text-mono-sm text-deep-burgundy">03</span>
+            <h3 class="col-span-4 font-headline text-headline-sm text-deep-burgundy">Practical Technology</h3>
+            <p class="col-span-6 font-body text-body-md text-light-on-surface">Choose technologies based on the problem, not trends.</p>
+          </div>
+          <div class="py-gutter-lg grid grid-cols-12 gap-gutter-md items-baseline">
+            <span class="col-span-2 font-mono text-mono-sm text-deep-burgundy">04</span>
+            <h3 class="col-span-4 font-headline text-headline-sm text-deep-burgundy">Clear Collaboration</h3>
+            <p class="col-span-6 font-body text-body-md text-light-on-surface">Transparent communication, realistic expectations, and clear deliverables.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- HOW WE WORK -->
+    <section class="py-section-lg border-b border-light-outline-variant">
+      <div class="max-w-[1240px] mx-auto px-gutter-xl flex flex-col gap-gutter-xl">
+        <div class="flex flex-col gap-gutter-xs max-w-2xl">
+          <span class="font-mono text-mono-sm text-deep-burgundy uppercase tracking-wider">Process</span>
+          <h2 class="font-display text-display-md text-deep-burgundy">How we work</h2>
+        </div>
+
+        <div class="grid grid-cols-4 gap-gutter-lg items-stretch">
+          <div class="h-full p-gutter-lg rounded-md bg-light-surface-container-low border border-light-outline-variant flex flex-col gap-gutter-md">
+            <span class="font-mono text-mono-sm text-deep-burgundy">01 — DISCOVER</span>
+            <h3 class="font-headline text-headline-md text-deep-burgundy">Discover</h3>
+            <p class="font-body text-body-md text-light-on-surface-variant">Understand your business, objectives, challenges and expectations.</p>
+          </div>
+          <div class="h-full p-gutter-lg rounded-md bg-light-surface-container-low border border-light-outline-variant flex flex-col gap-gutter-md">
+            <span class="font-mono text-mono-sm text-deep-burgundy">02 — PLAN</span>
+            <h3 class="font-headline text-headline-md text-deep-burgundy">Plan</h3>
+            <p class="font-body text-body-md text-light-on-surface-variant">Define the solution, scope, timeline and proposal.</p>
+          </div>
+          <div class="h-full p-gutter-lg rounded-md bg-light-surface-container-low border border-light-outline-variant flex flex-col gap-gutter-md">
+            <span class="font-mono text-mono-sm text-deep-burgundy">03 — BUILD</span>
+            <h3 class="font-headline text-headline-md text-deep-burgundy">Build</h3>
+            <p class="font-body text-body-md text-light-on-surface-variant">Design, develop, test and refine the solution.</p>
+          </div>
+          <div class="h-full p-gutter-lg rounded-md bg-deep-burgundy text-light-on-primary flex flex-col gap-gutter-md">
+            <span class="font-mono text-mono-sm text-dusty-pink">04 — DELIVER</span>
+            <h3 class="font-headline text-headline-md text-light-on-primary">Deliver</h3>
+            <p class="font-body text-body-md text-soft-blush">Launch the project and provide the agreed handover and support.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ABOUT THE FOUNDER -->
+    <section id="about" class="py-section-lg border-b border-light-outline-variant bg-light-surface-container-low">
+      <div class="max-w-[1240px] mx-auto px-gutter-xl grid grid-cols-12 gap-gutter-xl items-center">
+        <div class="col-span-5">
+          <div class="rounded-md overflow-hidden border border-light-outline-variant bg-soft-blush">
+            <img src="https://lh3.googleusercontent.com/aida/ALJJyrDE2of62kKjoFQGcU3p4mbN62nWOXrJ9R3rXoih6ZKPcIrqkQOyxveIguCfuyKtkpH3lSr_av3d5piqFMHdFUgpzZSU--IxhnOljMuHXSxSA6frElD0g-vyoVXe785XFO_C91fNIeTuTykCB4YOFMnnOZ6yAK_lhlSM-UFyurVhlCOO8_ohGcwJH4un0fEae89fDKMUv8idLRyzblVI_l_-I9Lh_Es3daq3g0IV7Ey0Ux_fiLpUBz02Mnqe" alt="Malak Kharbech, Founder of MK Digital Studio" class="w-full aspect-square object-cover object-top" data-stitch-original-src="0aba7b3d85087472===../../uploads/1758848371051-e172cd.jpg">
+          </div>
+        </div>
+
+        <div class="col-span-7 flex flex-col gap-gutter-lg">
+          <div class="flex flex-col gap-gutter-xs">
+            <span data-i18n="about.eyebrow" class="font-mono text-mono-sm text-deep-burgundy uppercase tracking-wider">About the Founder · Malak Kharbech</span>
+            <h2 data-i18n="about.title" class="font-display text-display-md text-deep-burgundy text-balance">Technology with purpose. Solutions with intention.</h2>
+          </div>
+
+          <div class="flex flex-col gap-gutter-md font-body text-body-lg text-light-on-surface max-w-prose">
+            <p data-i18n="about.p1" class="text-pretty">
+              Malak is the founder of MK Digital Studio, a technology and data-focused independent studio based in Tunisia.
+            </p>
+            <p data-i18n="about.p2" class="text-pretty">
+              With an academic background in Big Data and Data Analysis and ongoing engineering studies in Artificial Intelligence, she combines analytical thinking with practical software development.
+            </p>
+            <p data-i18n="about.p3" class="text-pretty">
+              Her approach focuses on understanding real problems and creating useful digital solutions through thoughtful design and technology.
+            </p>
+          </div>
+
+          <div class="grid grid-cols-2 gap-gutter-md pt-gutter-md border-t border-light-outline-variant">
+            <div class="flex flex-col gap-1">
+              <span data-i18n="about.edu.label" class="font-mono text-mono-sm text-deep-burgundy">ACADEMIC BACKGROUND</span>
+              <span data-i18n="about.edu.val" class="font-body text-body-md text-deep-burgundy font-bold">Big Data &amp; Data Analysis · AI Engineering Studies</span>
+            </div>
+            <div class="flex flex-col gap-1">
+              <span data-i18n="about.focus.label" class="font-mono text-mono-sm text-deep-burgundy">TECHNICAL FOCUS</span>
+              <span data-i18n="about.focus.val" class="font-body text-body-md text-deep-burgundy font-bold">Full-Stack Web, Business Intelligence &amp; Applied AI</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- CONVERSATION BAND (REPLACES FAKE TESTIMONIALS) -->
+    <section class="py-section-sm bg-deep-burgundy text-light-on-primary">
+      <div class="max-w-[1240px] mx-auto px-gutter-xl flex items-center justify-between gap-gutter-xl">
+        <h2 data-i18n="band.title" class="font-display text-headline-lg text-light-on-primary">
+          Every project starts with a conversation.
+        </h2>
+        <a href="#contact" class="inline-flex items-center justify-center gap-gutter-sm px-gutter-lg py-3 rounded-sm bg-warm-ivory text-deep-burgundy font-label text-label-lg hover:bg-soft-blush focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-dusty-pink transition-colors duration-state-change whitespace-nowrap">
+          <span data-i18n="cta.start">Start a Project</span>
+          <span class="material-symbols-outlined text-lg" aria-hidden="true">arrow_forward</span>
+        </a>
+      </div>
+    </section>
+
+    <!-- CONTACT & PROJECT INQUIRY -->
+    <section id="contact" class="py-section-lg border-b border-light-outline-variant">
+      <div class="max-w-[1240px] mx-auto px-gutter-xl grid grid-cols-12 gap-gutter-xl items-start">
+        <!-- Left Context & Direct Channels -->
+        <div class="col-span-5 flex flex-col gap-gutter-lg">
+          <div class="flex flex-col gap-gutter-sm">
+            <span data-i18n="contact.eyebrow" class="font-mono text-mono-sm text-deep-burgundy uppercase tracking-wider">Project Inquiry</span>
+            <h2 data-i18n="contact.title" class="font-display text-display-md text-deep-burgundy text-balance">Have a project in mind? Let&#39;s make it happen.</h2>
+            <p data-i18n="contact.desc" class="font-body text-body-lg text-light-on-surface-variant text-pretty">
+              Tell us what you&#39;re trying to build, improve or understand. We&#39;ll explore the possibilities together.
+            </p>
+          </div>
+
+          <div class="p-gutter-lg rounded-md bg-soft-blush border border-light-outline-variant flex flex-col gap-gutter-md">
+            <span data-i18n="contact.channels" class="font-mono text-mono-sm text-deep-burgundy uppercase tracking-wider">Direct Channels</span>
+            <div class="flex flex-col gap-3 font-body text-body-md">
+              <a href="mailto:malakkharbech9@gmail.com" class="flex items-center gap-3 text-deep-burgundy hover:text-deep-burgundy transition-colors duration-state-change">
+                <span class="material-symbols-outlined text-xl" aria-hidden="true">mail</span>
+                <span>malakkharbech9@gmail.com</span>
+              </a>
+              <a href="tel:+21624085210" class="flex items-center gap-3 text-deep-burgundy hover:text-deep-burgundy transition-colors duration-state-change">
+                <span class="material-symbols-outlined text-xl" aria-hidden="true">call</span>
+                <span dir="ltr">+216 24 085 210</span>
+              </a>
+              <a href="https://wa.me/21624085210" target="_blank" rel="noopener noreferrer" class="flex items-center gap-3 text-deep-burgundy hover:text-deep-burgundy transition-colors duration-state-change">
+                <span class="material-symbols-outlined text-xl" aria-hidden="true">chat</span>
+                <span>WhatsApp — <span dir="ltr">+216 24 085 210</span></span>
+              </a>
+              <a href="https://www.linkedin.com/in/malak-kharbech-0a44b2166/" target="_blank" rel="noopener noreferrer" class="flex items-center gap-3 text-deep-burgundy hover:text-deep-burgundy transition-colors duration-state-change">
+                <span class="material-symbols-outlined text-xl" aria-hidden="true">work</span>
+                <span>LinkedIn — Malak Kharbech</span>
+              </a>
+              <a href="https://github.com/malak-kh-afk/malak-kh-afk" target="_blank" rel="noopener noreferrer" class="flex items-center gap-3 text-deep-burgundy hover:text-deep-burgundy transition-colors duration-state-change">
+                <span class="material-symbols-outlined text-xl" aria-hidden="true">code</span>
+                <span>GitHub — malak-kh-afk</span>
+              </a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Right Project Inquiry Form -->
+        <div class="col-span-7 p-gutter-xl rounded-md bg-light-surface-container-low border border-light-outline-variant">
+          <form action="#" method="post" onsubmit="event.preventDefault(); document.getElementById(&#39;inquiry-note&#39;).hidden = false;" class="grid grid-cols-2 gap-gutter-md">
+            <label data-component-id="input-field-text" data-component-type="input-field" data-component-variant="text" class="flex flex-col gap-gutter-xs">
+              <span data-i18n="form.name" data-design-text-token="label-md" class="font-label text-label-md text-deep-burgundy uppercase tracking-wider">Full name *</span>
+              <input type="text" required placeholder="Amira Ben Salem" class="w-full px-gutter-md py-2.5 rounded-sm bg-light-surface border border-light-outline-variant text-body-md text-light-on-surface placeholder:text-light-on-surface-variant/60 focus:border-deep-burgundy focus:ring-1 focus:ring-primary-rose focus:outline-none">
+            </label>
+
+            <label data-component-id="input-field-icon" data-component-type="input-field" data-component-variant="with-icon" class="flex flex-col gap-gutter-xs">
+              <span data-i18n="form.email" data-design-text-token="label-md" class="font-label text-label-md text-deep-burgundy uppercase tracking-wider">Email *</span>
+              <div class="relative flex items-center">
+                <span aria-hidden="true" class="material-symbols-outlined text-lg text-light-on-surface-variant absolute left-3 pointer-events-none">mail</span>
+                <input type="email" required inputmode="email" placeholder="name@company.com" class="w-full pl-10 pr-gutter-md py-2.5 rounded-sm bg-light-surface border border-light-outline-variant text-body-md text-light-on-surface placeholder:text-light-on-surface-variant/60 focus:border-deep-burgundy focus:ring-1 focus:ring-primary-rose focus:outline-none">
+              </div>
+            </label>
+
+            <label class="flex flex-col gap-gutter-xs">
+              <span data-i18n="form.company" class="font-label text-label-md text-deep-burgundy uppercase tracking-wider">Company / Business (Optional)</span>
+              <input type="text" placeholder="Studio or organization name" class="w-full px-gutter-md py-2.5 rounded-sm bg-light-surface border border-light-outline-variant text-body-md text-light-on-surface placeholder:text-light-on-surface-variant/60 focus:border-deep-burgundy focus:ring-1 focus:ring-primary-rose focus:outline-none">
+            </label>
+
+            <label class="flex flex-col gap-gutter-xs">
+              <span data-i18n="form.country" class="font-label text-label-md text-deep-burgundy uppercase tracking-wider">Country *</span>
+              <input type="text" required placeholder="Tunisia, France, Canada..." class="w-full px-gutter-md py-2.5 rounded-sm bg-light-surface border border-light-outline-variant text-body-md text-light-on-surface placeholder:text-light-on-surface-variant/60 focus:border-deep-burgundy focus:ring-1 focus:ring-primary-rose focus:outline-none">
+            </label>
+
+            <label class="flex flex-col gap-gutter-xs">
+              <span data-i18n="form.service" class="font-label text-label-md text-deep-burgundy uppercase tracking-wider">Type of service *</span>
+              <select required class="w-full px-gutter-md py-2.5 rounded-sm bg-light-surface border border-light-outline-variant text-body-md text-light-on-surface focus:border-deep-burgundy focus:ring-1 focus:ring-primary-rose focus:outline-none">
+                <option value>Select a service</option>
+                <option>Website Development</option>
+                <option>E-commerce</option>
+                <option>Data Analytics &amp; BI</option>
+                <option>Custom Business Software</option>
+                <option>Automation &amp; AI</option>
+                <option>Other</option>
+              </select>
+            </label>
+
+            <label class="flex flex-col gap-gutter-xs">
+              <span data-i18n="form.budget" class="font-label text-label-md text-deep-burgundy uppercase tracking-wider">Approximate budget *</span>
+              <select required class="w-full px-gutter-md py-2.5 rounded-sm bg-light-surface border border-light-outline-variant text-body-md text-light-on-surface focus:border-deep-burgundy focus:ring-1 focus:ring-primary-rose focus:outline-none">
+                <option value>Select budget range</option>
+                <option>Under $250</option>
+                <option>$250–$500</option>
+                <option>$500–$1,000</option>
+                <option>$1,000–$3,000</option>
+                <option>Above $3,000</option>
+                <option>Not sure yet</option>
+              </select>
+            </label>
+
+            <label class="col-span-2 flex flex-col gap-gutter-xs">
+              <span data-i18n="form.timeline" class="font-label text-label-md text-deep-burgundy uppercase tracking-wider">Expected timeline</span>
+              <input type="text" placeholder="e.g. 4–6 weeks, or flexible" class="w-full px-gutter-md py-2.5 rounded-sm bg-light-surface border border-light-outline-variant text-body-md text-light-on-surface placeholder:text-light-on-surface-variant/60 focus:border-deep-burgundy focus:ring-1 focus:ring-primary-rose focus:outline-none">
+            </label>
+
+            <label class="col-span-2 flex flex-col gap-gutter-xs">
+              <span data-i18n="form.desc" class="font-label text-label-md text-deep-burgundy uppercase tracking-wider">Project description *</span>
+              <textarea rows="4" required placeholder="Describe your goals, key features, or data challenges..." class="w-full px-gutter-md py-2.5 rounded-sm bg-light-surface border border-light-outline-variant text-body-md text-light-on-surface placeholder:text-light-on-surface-variant/60 focus:border-deep-burgundy focus:ring-1 focus:ring-primary-rose focus:outline-none"></textarea>
+            </label>
+
+            <div class="col-span-2 flex items-center justify-between gap-gutter-md pt-2">
+              <span data-i18n="form.ready" class="font-body text-body-sm text-light-on-surface-variant">Form UI ready for backend / email integration.</span>
+              <button data-component-id="button-with-icon" data-component-type="button" data-component-variant="with-icon" type="submit" class="inline-flex items-center justify-center gap-gutter-sm px-gutter-lg py-3 rounded-sm bg-deep-burgundy text-light-on-primary font-label text-label-lg hover:bg-dark-charcoal focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary-rose focus-visible:ring-offset-2 focus-visible:ring-offset-warm-ivory transition-colors duration-state-change ease-state-change">
+                <span class="material-symbols-outlined text-lg" aria-hidden="true">send</span>
+                <span data-i18n="form.submit" data-design-text-token="label-lg">Send Project Inquiry</span>
+              </button>
+            </div>
+
+            <div id="inquiry-note" hidden data-i18n="form.note" class="col-span-2 p-gutter-md rounded-sm bg-soft-blush border border-primary-rose font-body text-body-sm text-deep-burgundy">
+              Preview state: This form interface is ready to connect to your email or API endpoint.
+            </div>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- FOOTER -->
+  <footer class="bg-dark-charcoal text-warm-ivory py-section-sm">
+    <div class="max-w-[1240px] mx-auto px-gutter-xl flex flex-col gap-gutter-xl">
+      <div class="grid grid-cols-12 gap-gutter-xl">
+        <div class="col-span-5 flex flex-col gap-gutter-md">
+          <div class="flex items-center gap-3">
+            <svg width="36" height="36" viewBox="0 0 44 44" fill="none" xmlns="http://www.w3.org/2000/svg" aria-label="MK Digital Studio Monogram">
+              <rect x="1" y="1" width="42" height="42" rx="4" stroke="#E9A8C5" stroke-width="1.5" fill="#481B37"></rect>
+              <path d="M10 31V13L18 24L26 13V31" stroke="#FFF8FB" stroke-width="2.4" stroke-linecap="square" stroke-linejoin="miter"></path>
+              <path d="M26 22L34 13" stroke="#E9A8C5" stroke-width="2.4" stroke-linecap="square"></path>
+              <path d="M27.5 20.5L34.5 31" stroke="#FFF8FB" stroke-width="2.4" stroke-linecap="square"></path>
+              <circle cx="34" cy="13" r="1.75" fill="#E9A8C5"></circle>
+            </svg>
+            <span class="font-headline text-headline-sm text-warm-ivory">MK DIGITAL STUDIO</span>
+          </div>
+          <p data-i18n="footer.desc" class="font-body text-body-md text-dusty-pink max-w-sm">
+            Independent digital solutions studio founded by Malak Kharbech in Tunisia, serving local and international businesses.
+          </p>
+          <p data-i18n="footer.quote" class="font-headline italic text-headline-sm text-soft-blush">
+            &#34;Built with purpose. Powered by ideas.&#34;
+          </p>
+        </div>
+
+        <div class="col-span-2 flex flex-col gap-2">
+          <span data-i18n="nav.services" class="font-mono text-mono-sm text-dusty-pink uppercase mb-1">Services</span>
+          <a href="#services" class="font-body text-body-sm text-soft-blush hover:text-dusty-pink">Web Development</a>
+          <a href="#services" class="font-body text-body-sm text-soft-blush hover:text-dusty-pink">Data &amp; BI</a>
+          <a href="#services" class="font-body text-body-sm text-soft-blush hover:text-dusty-pink">Business Solutions</a>
+          <a href="#services" class="font-body text-body-sm text-soft-blush hover:text-dusty-pink">Automation &amp; AI</a>
+        </div>
+
+        <div class="col-span-2 flex flex-col gap-2">
+          <span data-i18n="nav.work" class="font-mono text-mono-sm text-dusty-pink uppercase mb-1">Projects</span>
+          <a href="#work" class="font-body text-body-sm text-soft-blush hover:text-dusty-pink">Souqi</a>
+          <a href="#work" class="font-body text-body-sm text-soft-blush hover:text-dusty-pink">EcoTrack</a>
+          <a href="#work" class="font-body text-body-sm text-soft-blush hover:text-dusty-pink">CloudForge</a>
+          <a href="#work" class="font-body text-body-sm text-soft-blush hover:text-dusty-pink">Analytics &amp; BI</a>
+        </div>
+
+        <div class="col-span-3 flex flex-col gap-2">
+          <span data-i18n="footer.connect" class="font-mono text-mono-sm text-dusty-pink uppercase mb-1">Connect</span>
+          <a href="mailto:malakkharbech9@gmail.com" class="font-body text-body-sm text-soft-blush hover:text-dusty-pink">malakkharbech9@gmail.com</a>
+          <a href="tel:+21624085210" dir="ltr" class="font-body text-body-sm text-soft-blush hover:text-dusty-pink w-fit">+216 24 085 210</a>
+          <a href="https://www.linkedin.com/in/malak-kharbech-0a44b2166/" target="_blank" rel="noopener noreferrer" class="font-body text-body-sm text-soft-blush hover:text-dusty-pink">LinkedIn</a>
+          <a href="https://github.com/malak-kh-afk/malak-kh-afk" target="_blank" rel="noopener noreferrer" class="font-body text-body-sm text-soft-blush hover:text-dusty-pink">GitHub</a>
+          <a href="#contact" class="font-label text-label-lg text-dusty-pink hover:text-warm-ivory mt-2 inline-flex items-center gap-1">
+            <span data-i18n="cta.start">Start a Project</span>
+            <span class="material-symbols-outlined text-base" aria-hidden="true">arrow_forward</span>
+          </a>
+        </div>
+      </div>
+
+      <div class="border-t border-light-outline/40 pt-gutter-md flex items-center justify-between font-mono text-mono-sm text-dusty-pink">
+        <span data-i18n="footer.copy">© 2026 MK Digital Studio. All rights reserved.</span>
+        <span data-i18n="brand.location">Tunisia &amp; Worldwide</span>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    const translations = {
+      en: {
+        "brand.location": "Tunisia & Worldwide",
+        "nav.home": "Home",
+        "nav.services": "Services",
+        "nav.work": "Our Work",
+        "nav.about": "About",
+        "nav.contact": "Contact",
+        "cta.start": "Start a Project",
+        "cta.explore": "Explore Our Work",
+        "hero.label": "Independent Digital Solutions Studio · Tunisia & Worldwide",
+        "hero.title": "Your ideas deserve more than just an idea.",
+        "hero.subtitle": "We design, build and deliver digital solutions that help businesses work smarter and grow.",
+        "hero.desc": "From professional websites to business intelligence and custom digital platforms, we turn complex challenges into practical solutions.",
+        "hero.tagline": "We turn ideas into digital solutions.",
+        "hero.support": "Web development, business intelligence, and practical digital solutions designed to help businesses grow.",
+        "services.eyebrow": "Studio Capabilities",
+        "services.title": "What can we build for you?",
+        "services.intro": "Every business has different challenges. We create digital solutions around your actual needs.",
+        "work.eyebrow": "Selected Work · Founder-Built Projects",
+        "work.title": "Real ideas. Practical solutions.",
+        "work.desc": "A selection of digital products, platforms and analytical projects developed by MK Digital Studio's founder.",
+        "about.eyebrow": "About the Founder · Malak Kharbech",
+        "about.title": "Technology with purpose. Solutions with intention.",
+        "about.p1": "Malak is the founder of MK Digital Studio, a technology and data-focused independent studio based in Tunisia.",
+        "about.p2": "With an academic background in Big Data and Data Analysis and ongoing engineering studies in Artificial Intelligence, she combines analytical thinking with practical software development.",
+        "about.p3": "Her approach focuses on understanding real problems and creating useful digital solutions through thoughtful design and technology.",
+        "about.edu.label": "ACADEMIC BACKGROUND",
+        "about.edu.val": "Big Data & Data Analysis · AI Engineering Studies",
+        "about.focus.label": "TECHNICAL FOCUS",
+        "about.focus.val": "Full-Stack Web, Business Intelligence & Applied AI",
+        "band.title": "Every project starts with a conversation.",
+        "contact.eyebrow": "Project Inquiry",
+        "contact.title": "Have a project in mind? Let's make it happen.",
+        "contact.desc": "Tell us what you're trying to build, improve or understand. We'll explore the possibilities together.",
+        "contact.channels": "Direct Channels",
+        "form.name": "Full name *",
+        "form.email": "Email *",
+        "form.company": "Company / Business (Optional)",
+        "form.country": "Country *",
+        "form.service": "Type of service *",
+        "form.budget": "Approximate budget *",
+        "form.timeline": "Expected timeline",
+        "form.desc": "Project description *",
+        "form.ready": "Form UI ready for backend / email integration.",
+        "form.submit": "Send Project Inquiry",
+        "form.note": "Preview state: This form interface is ready to connect to your email or API endpoint.",
+        "footer.desc": "Independent digital solutions studio founded by Malak Kharbech in Tunisia, serving local and international businesses.",
+        "footer.quote": "\"Built with purpose. Powered by ideas.\"",
+        "footer.connect": "Connect",
+        "footer.copy": "© 2026 MK Digital Studio. All rights reserved."
+      },
+      fr: {
+        "brand.location": "Tunisie & International",
+        "nav.home": "Accueil",
+        "nav.services": "Services",
+        "nav.work": "Projets",
+        "nav.about": "À propos",
+        "nav.contact": "Contact",
+        "cta.start": "Démarrer un projet",
+        "cta.explore": "Découvrir nos projets",
+        "hero.label": "Studio Indépendant de Solutions Digitales · Tunisie & International",
+        "hero.title": "Vos idées méritent plus qu'une simple idée.",
+        "hero.subtitle": "Nous concevons, développons et livrons des solutions digitales qui aident les entreprises à travailler plus intelligemment.",
+        "hero.desc": "Des sites web professionnels aux tableaux de bord décisionnels et plateformes sur mesure, nous transformons les défis complexes en solutions concrètes.",
+        "hero.tagline": "Nous transformons les idées en solutions digitales.",
+        "hero.support": "Développement web, business intelligence et solutions digitales conçues pour accompagner la croissance des entreprises.",
+        "services.eyebrow": "Expertises du Studio",
+        "services.title": "Que pouvons-nous construire pour vous ?",
+        "services.intro": "Chaque entreprise a des défis uniques. Nous créons des solutions digitales adaptées à vos besoins réels.",
+        "work.eyebrow": "Sélection de Projets · Fondatrice",
+        "work.title": "Des idées concrètes. Des solutions pratiques.",
+        "work.desc": "Une sélection de produits digitaux, plateformes et projets analytiques développés par la fondatrice de MK Digital Studio.",
+        "about.eyebrow": "À propos de la fondatrice · Malak Kharbech",
+        "about.title": "La technologie avec du sens. Des solutions avec intention.",
+        "about.p1": "Malak est la fondatrice de MK Digital Studio, un studio indépendant basé en Tunisie spécialisé dans la technologie et la donnée.",
+        "about.p2": "Avec une formation académique en Big Data et Analyse de Données et des études d'ingénierie en Intelligence Artificielle, elle allie rigueur analytique et développement logiciel pratique.",
+        "about.p3": "Son approche vise à comprendre les problématiques réelles et à créer des solutions digitales utiles grâce à un design soigné et une technologie adaptée.",
+        "about.edu.label": "PARCOURS ACADÉMIQUE",
+        "about.edu.val": "Big Data & Analyse de Données · Cycle Ingénieur IA",
+        "about.focus.label": "EXPERTISE TECHNIQUE",
+        "about.focus.val": "Web Full-Stack, Business Intelligence & IA Appliquée",
+        "band.title": "Chaque projet commence par une conversation.",
+        "contact.eyebrow": "Demande de Projet",
+        "contact.title": "Un projet en tête ? Concrétisons-le ensemble.",
+        "contact.desc": "Expliquez-nous ce que vous souhaitez créer, améliorer ou analyser. Nous explorerons les meilleures options ensemble.",
+        "contact.channels": "Canaux Directs",
+        "form.name": "Nom complet *",
+        "form.email": "E-mail *",
+        "form.company": "Entreprise / Organisation (Optionnel)",
+        "form.country": "Pays *",
+        "form.service": "Type de service *",
+        "form.budget": "Budget approximatif *",
+        "form.timeline": "Délai souhaité",
+        "form.desc": "Description du projet *",
+        "form.ready": "Interface prête pour l'intégration e-mail ou API.",
+        "form.submit": "Envoyer la demande",
+        "form.note": "Aperçu : L'interface du formulaire est prête à être connectée à votre e-mail ou API.",
+        "footer.desc": "Studio indépendant de solutions digitales fondé par Malak Kharbech en Tunisie, au service des entreprises locales et internationales.",
+        "footer.quote": "« Construit avec sens. Propulsé par les idées. »",
+        "footer.connect": "Contact",
+        "footer.copy": "© 2026 MK Digital Studio. Tous droits réservés."
+      },
+      ar: {
+        "brand.location": "تونس والعالم",
+        "nav.home": "الرئيسية",
+        "nav.services": "الخدمات",
+        "nav.work": "أعمالنا",
+        "nav.about": "من نحن",
+        "nav.contact": "تواصل معنا",
+        "cta.start": "ابدأ مشروعك",
+        "cta.explore": "استكشف أعمالنا",
+        "hero.label": "استوديو مستقل للحلول الرقمية · تونس والعالم",
+        "hero.title": "أفكارك تستحق أكثر من مجرد فكرة.",
+        "hero.subtitle": "نصمم ونبني ونقدّم حلولاً رقمية تساعد الشركات على العمل بذكاء أكبر والنمو.",
+        "hero.desc": "من المواقع الاحترافية إلى ذكاء الأعمال والمنصات الرقمية المخصصة، نحوّل التحديات المعقدة إلى حلول عملية.",
+        "hero.tagline": "نحوّل الأفكار إلى حلول رقمية.",
+        "hero.support": "تطوير الويب وذكاء الأعمال وحلول رقمية عملية مصممة لمساعدة الشركات على النمو.",
+        "services.eyebrow": "قدرات الاستوديو",
+        "services.title": "ماذا يمكننا أن نبني لك؟",
+        "services.intro": "لكل مشروع تحدياته الخاصة. نصمم حلولاً رقمية مبنية على احتياجاتك الفعلية.",
+        "work.eyebrow": "أعمال مختارة · تطوير المؤسِّسة",
+        "work.title": "أفكار حقيقية. حلول عملية.",
+        "work.desc": "مختارات من المنتجات الرقمية والمنصات والمشاريع التحليلية التي طورتها مؤسِّسة MK Digital Studio.",
+        "about.eyebrow": "عن المؤسِّسة · ملاك خرباش",
+        "about.title": "تقنية هادفة. حلول مدروسة.",
+        "about.p1": "ملاك هي مؤسِّسة MK Digital Studio، استوديو مستقل مقره تونس يركز على التكنولوجيا والبيانات.",
+        "about.p2": "بخلفية أكاديمية في البيانات الضخمة وتحليل البيانات ودراسات هندسية مستمرة في الذكاء الاصطناعي، تجمع بين التفكير التحليلي وتطوير البرمجيات العملي.",
+        "about.p3": "يركز منهجها على فهم المشكلات الحقيقية وبناء حلول رقمية مفيدة عبر تصميم متقن وتقنيات فعّالة.",
+        "about.edu.label": "المسار الأكاديمي",
+        "about.edu.val": "البيانات الضخمة وتحليل البيانات · هندسة الذكاء الاصطناعي",
+        "about.focus.label": "التركيز التقني",
+        "about.focus.val": "تطوير الويب المتكامل، ذكاء الأعمال والذكاء الاصطناعي التطبيقي",
+        "band.title": "كل مشروع يبدأ بمحادثة.",
+        "contact.eyebrow": "استفسار عن مشروع",
+        "contact.title": "هل لديك فكرة مشروع؟ لنحوّلها إلى واقع.",
+        "contact.desc": "أخبرنا بما تسعى إلى بنائه أو تحسينه أو فهمه، وسنستكشف الحلول الأنسب معاً.",
+        "contact.channels": "قنوات التواصل المباشر",
+        "form.name": "الاسم الكامل *",
+        "form.email": "البريد الإلكتروني *",
+        "form.company": "الشركة / المؤسسة (اختياري)",
+        "form.country": "البلد *",
+        "form.service": "نوع الخدمة *",
+        "form.budget": "الميزانية التقريبية *",
+        "form.timeline": "الإطار الزمني المتوقع",
+        "form.desc": "وصف المشروع *",
+        "form.ready": "واجهة النموذج جاهزة للربط مع البريد الإلكتروني أو الخادم.",
+        "form.submit": "إرسال طلب المشروع",
+        "form.note": "وضع المعاينة: واجهة النموذج جاهزة للربط مع البريد الإلكتروني أو الخادم.",
+        "footer.desc": "استوديو مستقل للحلول الرقمية أسسته ملاك خرباش في تونس، لخدمة الشركات المحلية والدولية.",
+        "footer.quote": "« صُمم بهدف. ويقوده الإبداع. »",
+        "footer.connect": "تواصل معنا",
+        "footer.copy": "© 2026 MK Digital Studio. جميع الحقوق محفوظة."
+      }
+    };
+
+    function setLanguage(lang) {
+      const dict = translations[lang] || translations.en;
+      document.documentElement.lang = lang;
+      document.documentElement.dir = lang === "ar" ? "rtl" : "ltr";
+      document.querySelectorAll("[data-i18n]").forEach((el) => {
+        const key = el.getAttribute("data-i18n");
+        if (dict[key]) el.textContent = dict[key];
+      });
+      document.querySelectorAll("[data-lang-btn]").forEach((btn) => {
+        const active = btn.getAttribute("data-lang-btn") === lang;
+        btn.classList.toggle("bg-deep-burgundy", active);
+        btn.classList.toggle("text-light-on-primary", active);
+        btn.classList.toggle("text-light-on-surface-variant", !active);
+      });
+    }
+  </script>
+
+
+
+</body></html>
