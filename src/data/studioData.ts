@@ -461,7 +461,7 @@ export const TRANSLATIONS: Record<Language, StudioTranslations> = {
   ar: {
     seoTitle: 'MK Digital Studio — الويب والبيانات والحلول الرقمية',
     seoDescription:
-      'استوديو رقمي مستقل أسسته ملاك خرباش في تونس. تطوير الويب وذكاء الأعمال وأدوات الشركات والأتمتة العملية.',
+      'استوديو رقمي مستقل أسسته ملك خرباش في تونس. تطوير الويب وذكاء الأعمال وأدوات الشركات والأتمتة العملية.',
     seoLocale: 'ar_TN',
     primaryNavLabel: 'التنقل الرئيسي',
     languageSelectorLabel: 'اختيار اللغة',
@@ -507,11 +507,11 @@ export const TRANSLATIONS: Record<Language, StudioTranslations> = {
       'العمل المباشر مع المؤسِّسة يعني إجابات واضحة ومواعيد واقعية دون تعقيدات الوسطاء.',
     processEyebrow: 'منهجية العمل',
     processTitle: 'كيف نعمل',
-    aboutEyebrow: 'عن المؤسِّسة · ملاك خرباش',
-    founderName: 'ملاك خرباش',
+    aboutEyebrow: 'عن المؤسِّسة · ملك خرباش',
+    founderName: 'ملك خرباش',
     aboutTitle: 'تقنية هادفة. حلول مدروسة.',
     aboutP1:
-      'ملاك هي مؤسِّسة MK Digital Studio، استوديو مستقل مقره تونس يركز على التكنولوجيا والبيانات.',
+      'ملك هي مؤسِّسة MK Digital Studio، استوديو مستقل مقره تونس يركز على التكنولوجيا والبيانات.',
     aboutP2:
       'خريجة البيانات الضخمة وتحليل البيانات من الجامعة المركزية بتونس (2023–2026) مع دراسات مستمرة في الذكاء الاصطناعي، تجمع بين التفكير التحليلي وهندسة الويب الموثوقة.',
     aboutP3:
@@ -589,7 +589,7 @@ export const TRANSLATIONS: Record<Language, StudioTranslations> = {
     caseInspect: 'استعراض التفاصيل',
     caseClose: 'إغلاق',
     footerDesc:
-      'استوديو مستقل للحلول الرقمية أسسته ملاك خرباش في تونس، لخدمة الشركات المحلية والدولية.',
+      'استوديو مستقل للحلول الرقمية أسسته ملك خرباش في تونس، لخدمة الشركات المحلية والدولية.',
     footerQuote: '« صُمم بهدف. ويقوده الإبداع. »',
     footerServices: 'الخدمات',
     footerProjects: 'المشاريع',
