@@ -87,10 +87,10 @@ export function Header({
           className="inline-flex items-center gap-2.5 md:gap-3 text-start focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary-rose rounded-sm shrink-0 cursor-pointer"
         >
           <span className="hidden md:inline-flex">
-            <BrandMonogram variant="light" size={40} />
+            <BrandMonogram size={40} />
           </span>
           <span className="inline-flex md:hidden">
-            <BrandMonogram variant="light" size={32} />
+            <BrandMonogram size={32} />
           </span>
           <span className="flex flex-col">
             <span className="font-headline text-headline-sm text-deep-burgundy tracking-tight leading-none whitespace-nowrap">
