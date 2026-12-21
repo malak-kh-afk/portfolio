@@ -1,7 +1,7 @@
 import { useState } from 'react';
 import { ExternalLink, Maximize2 } from 'lucide-react';
 import { ProjectId, ProjectScreenshot } from '../types';
-import { BI_STUDIES, CLOUDFORGE_GALLERY, SHOPNA_GALLERY } from '../data/studioData';
+import { assetUrl, BI_STUDIES, CLOUDFORGE_GALLERY, SHOPNA_GALLERY } from '../data/studioData';
 
 interface ProjectMockupProps {
   projectId: ProjectId;
@@ -53,7 +53,7 @@ export function ProjectMockup({
 
   if (projectId === 'moon-architecte') {
     const cover: ProjectScreenshot = {
-      src: '/assets/github/moon_cover.jpg',
+      src: assetUrl('github/moon_cover.jpg'),
       label: 'Moon Architecte',
       caption: "Cabinet d'architecture Nour Kharbech — Bizerte (Live website)",
     };

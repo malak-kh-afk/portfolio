@@ -7,6 +7,8 @@ import {
   ServiceKey,
 } from '../types';
 
+export const assetUrl = (path: string) => `${import.meta.env.BASE_URL}assets/${path}`;
+
 export const FOUNDER_PHOTO_URL =
   'https://lh3.googleusercontent.com/aida/ALJJyrDE2of62kKjoFQGcU3p4mbN62nWOXrJ9R3rXoih6ZKPcIrqkQOyxveIguCfuyKtkpH3lSr_av3d5piqFMHdFUgpzZSU--IxhnOljMuHXSxSA6frElD0g-vyoVXe785XFO_C91fNIeTuTykCB4YOFMnnOZ6yAK_lhlSM-UFyurVhlCOO8_ohGcwJH4un0fEae89fDKMUv8idLRyzblVI_l_-I9Lh_Es3daq3g0IV7Ey0Ux_fiLpUBz02Mnqe';
 
@@ -874,29 +876,29 @@ export interface ProjectDef {
 
 export const CLOUDFORGE_GALLERY: ProjectScreenshot[] = [
   {
-    src: '/assets/aistudio/draft_proposals_eccd821c.png',
+    src: assetUrl('aistudio/draft_proposals_eccd821c.png'),
     label: 'Proposals',
     caption: 'Plan → Approval → Execution proposals queue with Approve & Deploy gates',
   },
   {
-    src: '/assets/aistudio/ressource_fleet_a27b96a5.png',
+    src: assetUrl('aistudio/ressource_fleet_a27b96a5.png'),
     label: 'Fleet Operations',
     caption: 'Live resource fleet cards across OpenShift, Kubernetes, and VMware',
   },
   {
-    src: '/assets/aistudio/forge_assistant_8c8b492b.png',
+    src: assetUrl('aistudio/forge_assistant_8c8b492b.png'),
     label: 'Forge Assistant',
     caption: 'Natural-language AI request workspace with quick provisioning templates',
     trimTopBar: true,
   },
   {
-    src: '/assets/aistudio/inspect_resoources__1efef38f.png',
+    src: assetUrl('aistudio/inspect_resoources__1efef38f.png'),
     label: 'Inspector',
     caption: 'Container audit modal displaying generated OpenShift/Terraform specs & parameters',
     trimTopBar: true,
   },
   {
-    src: '/assets/aistudio/ressource_registry_87f1c420.png',
+    src: assetUrl('aistudio/ressource_registry_87f1c420.png'),
     label: 'Registry',
     caption: 'Multi-provider resource registry filtering VMware, OpenShift, AWS & OpenStack',
     trimTopBar: true,
@@ -905,12 +907,12 @@ export const CLOUDFORGE_GALLERY: ProjectScreenshot[] = [
 
 export const SHOPNA_GALLERY: ProjectScreenshot[] = [
   {
-    src: '/assets/github/shopna_storefront.png',
+    src: assetUrl('github/shopna_storefront.png'),
     label: 'Storefront',
     caption: 'ShopNa customer storefront hero with product browsing, cart, login & registration',
   },
   {
-    src: '/assets/github/shopna_admin.png',
+    src: assetUrl('github/shopna_admin.png'),
     label: 'Admin Dashboard',
     caption: 'ShopNa admin panel with user & product KPIs, recent sign-ups, and low stock alerts',
   },
@@ -927,7 +929,7 @@ export const BI_STUDIES: BiStudyItem[] = [
     tools: ['Power BI', 'Power Query', 'DAX', 'Excel', 'Python'],
     repoUrl: 'https://github.com/malak-kh-afk/baby-dashboard-',
     image: {
-      src: '/assets/github/baby_overview.png',
+      src: assetUrl('github/baby_overview.png'),
       label: 'Dashboard Overview',
       caption: 'Full Power BI overview — KPIs, age of first exposure, parent usage & sleep impact',
     },
@@ -942,7 +944,7 @@ export const BI_STUDIES: BiStudyItem[] = [
     tools: ['Python', 'Pandas', 'Scikit-learn', 'Matplotlib', 'Seaborn'],
     repoUrl: 'https://github.com/malak-kh-afk/heart-disease-clustering',
     image: {
-      src: '/assets/github/heart_kmeans.png',
+      src: assetUrl('github/heart_kmeans.png'),
       label: 'K-Means Clusters',
       caption: 'Heart patient cluster visualization generated in Python (age vs. cholesterol)',
     },
@@ -957,7 +959,7 @@ export const BI_STUDIES: BiStudyItem[] = [
     tools: ['Python', 'Scikit-learn', 'Matplotlib'],
     repoUrl: 'https://github.com/malak-kh-afk/heart-disease-clustering',
     image: {
-      src: '/assets/github/heart_dendrogram.png',
+      src: assetUrl('github/heart_dendrogram.png'),
       label: 'Dendrogram',
       caption: 'Hierarchical clustering dendrogram showing patient similarity distances',
     },
@@ -1045,7 +1047,7 @@ export const PROJECTS: ProjectDef[] = [
     liveLabel: 'site',
     gallery: [
       {
-        src: '/assets/github/moon_cover.jpg',
+        src: assetUrl('github/moon_cover.jpg'),
         label: 'Featured Villa',
         caption: 'Residential project showcase from Moon Architecte (Bizerte)',
       },
@@ -1228,22 +1230,22 @@ export const PROJECTS: ProjectDef[] = [
     repoUrl: 'https://github.com/malak-kh-afk/baby-dashboard-',
     gallery: [
       {
-        src: '/assets/github/baby_overview.png',
+        src: assetUrl('github/baby_overview.png'),
         label: 'Power BI Overview',
         caption: 'Baby Screen Exposure Survey — KPIs & breakdown charts',
       },
       {
-        src: '/assets/github/baby_charts.png',
+        src: assetUrl('github/baby_charts.png'),
         label: 'Survey Charts',
         caption: 'Detailed donut & bar breakdowns of early screen exposure',
       },
       {
-        src: '/assets/github/heart_kmeans.png',
+        src: assetUrl('github/heart_kmeans.png'),
         label: 'K-Means Plot',
         caption: 'Heart disease patient clusters (age vs. cholesterol)',
       },
       {
-        src: '/assets/github/heart_dendrogram.png',
+        src: assetUrl('github/heart_dendrogram.png'),
         label: 'Dendrogram',
         caption: 'Hierarchical clustering dendrogram linkage visualization',
       },
