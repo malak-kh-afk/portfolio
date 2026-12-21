@@ -22,7 +22,7 @@ export function AboutSection({ t }: AboutSectionProps) {
                 <BrandMonogram size={72} />
                 <div className="flex flex-col gap-1">
                   <span className="font-display text-headline-lg text-deep-burgundy">
-                    Malak Kharbech
+                    {t.founderName}
                   </span>
                   <span className="font-mono text-mono-sm text-light-on-surface-variant">
                     Founder · MK Digital Studio
