@@ -79,7 +79,7 @@ export function Header({
 
   return (
     <header className="sticky top-0 z-40 bg-light-surface/95 backdrop-blur-sm border-b border-light-outline-variant">
-      <div className="max-w-[1240px] mx-auto px-5 md:px-gutter-xl h-16 md:h-20 flex items-center justify-between gap-4 md:gap-gutter-lg">
+      <div className="max-w-[1240px] mx-auto px-3 sm:px-5 md:px-gutter-xl h-16 md:h-20 flex items-center justify-between gap-2 sm:gap-4 md:gap-gutter-lg">
         {/* Brand Monogram & Wordmark */}
         <button
           type="button"
@@ -87,10 +87,10 @@ export function Header({
           className="inline-flex items-center gap-2.5 md:gap-3 text-start focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary-rose rounded-sm shrink-0 cursor-pointer"
         >
           <span className="hidden md:inline-flex">
-            <BrandMonogram variant="light" size={40} />
+            <BrandMonogram size={40} />
           </span>
           <span className="inline-flex md:hidden">
-            <BrandMonogram variant="light" size={32} />
+            <BrandMonogram size={32} />
           </span>
           <span className="flex flex-col">
             <span className="font-headline text-headline-sm text-deep-burgundy tracking-tight leading-none whitespace-nowrap">
@@ -105,7 +105,7 @@ export function Header({
 
         {/* Desktop Primary Nav */}
         <nav
-          aria-label="Primary Navigation"
+          aria-label={t.primaryNavLabel}
           className="hidden lg:flex items-center gap-gutter-xl"
         >
           {navItems.map((item) => (
@@ -126,11 +126,11 @@ export function Header({
         </nav>
 
         {/* Language Switcher + CTA + Mobile Menu Toggle */}
-        <div className="flex items-center gap-2 md:gap-gutter-md shrink-0">
+        <div className="flex items-center gap-1 sm:gap-2 md:gap-gutter-md shrink-0">
           <div
             className="inline-flex items-center border border-light-outline-variant rounded-sm bg-light-surface-container-low p-0.5"
             role="group"
-            aria-label="Language selector"
+            aria-label={t.languageSelectorLabel}
           >
             {LANGUAGES.map((l) => {
               const active = lang === l.code;
@@ -163,7 +163,7 @@ export function Header({
           <button
             type="button"
             onClick={() => setDrawerOpen((prev) => !prev)}
-            aria-label={drawerOpen ? 'Close navigation menu' : 'Open navigation menu'}
+            aria-label={drawerOpen ? t.closeMenuLabel : t.openMenuLabel}
             aria-expanded={drawerOpen}
             className="lg:hidden inline-flex items-center justify-center w-10 h-10 rounded-sm border border-light-outline-variant bg-light-surface-container-low text-deep-burgundy hover:bg-soft-blush focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary-rose transition-colors duration-150 cursor-pointer"
           >
@@ -175,7 +175,7 @@ export function Header({
       {/* Mobile Collapsible Drawer */}
       {drawerOpen && (
         <nav
-          aria-label="Mobile Navigation"
+          aria-label={t.primaryNavLabel}
           className="lg:hidden border-t border-light-outline-variant bg-light-surface-container-low px-5 py-4 flex flex-col gap-2"
         >
           {navItems.map((item) => (

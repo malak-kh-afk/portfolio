@@ -22,7 +22,7 @@ export function Footer({ lang, t, onNavigate, onOpenProject }: FooterProps) {
               onClick={() => onNavigate('home', 'home')}
               className="inline-flex items-center gap-3 w-fit cursor-pointer focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-dusty-pink rounded-sm"
             >
-              <BrandMonogram variant="dark" size={36} />
+              <BrandMonogram size={36} />
               <span className="font-headline text-headline-sm text-warm-ivory tracking-tight">
                 MK DIGITAL STUDIO
               </span>

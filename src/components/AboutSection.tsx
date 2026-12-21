@@ -19,7 +19,7 @@ export function AboutSection({ t }: AboutSectionProps) {
           <div className="rounded-md overflow-hidden border border-light-outline-variant bg-soft-blush aspect-square w-full flex items-center justify-center">
             {imageError ? (
               <div className="w-full h-full flex flex-col items-center justify-center gap-4 p-8 text-center bg-gradient-to-br from-soft-blush via-warm-ivory to-dusty-pink/40">
-                <BrandMonogram variant="light" size={72} />
+                <BrandMonogram size={72} />
                 <div className="flex flex-col gap-1">
                   <span className="font-display text-headline-lg text-deep-burgundy">
                     Malak Kharbech

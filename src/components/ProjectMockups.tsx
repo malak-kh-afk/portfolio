@@ -99,9 +99,9 @@ export function ProjectMockup({
         <div className="rounded-sm bg-light-surface border border-light-outline-variant p-gutter-md flex flex-col gap-3">
           <div className="flex items-center justify-between gap-2 border-b border-light-outline-variant pb-2">
             <span className="font-mono text-mono-sm text-deep-burgundy">
-              souqi-red.vercel.app
+              Souqi · Feature overview
             </span>
-            <span className="font-mono text-mono-sm text-success">Live on Vercel</span>
+            <span className="font-mono text-mono-sm text-success">Live app</span>
           </div>
 
           <div className="rounded-sm bg-[#702d43] text-warm-ivory p-4 md:p-5 flex flex-col gap-2">
@@ -225,7 +225,7 @@ export function ProjectMockup({
           <div className="flex items-center justify-between gap-2 font-mono text-mono-sm text-deep-burgundy">
             <span>Power BI · Baby Screen Survey</span>
             <span className="text-light-on-surface-variant">
-              4 Analytics Projects
+              {BI_STUDIES.length} Analytics Studies
             </span>
           </div>
         </div>
@@ -377,7 +377,7 @@ export function ProjectMockup({
       <div className="rounded-sm bg-light-surface border border-light-outline-variant p-gutter-md flex flex-col gap-3">
         <div className="flex items-center justify-between gap-2 border-b border-light-outline-variant pb-2">
           <span className="font-mono text-mono-sm text-deep-burgundy">
-            Smart Library · SQLite Schema
+            Smart Library · System overview
           </span>
           <span className="font-mono text-mono-sm text-success">
             6 Tables · unittest
