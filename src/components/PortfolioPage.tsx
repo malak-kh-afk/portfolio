@@ -160,16 +160,32 @@ export function PortfolioPage({
                     <span className="font-mono text-mono-sm text-deep-burgundy">
                       Case Study {project.index} · {project.categoryLabel[lang]}
                     </span>
-                    <span
-                      className={`font-mono text-mono-sm shrink-0 ${
-                        project.status === 'live'
-                          ? 'text-success font-medium'
-                          : 'text-deep-burgundy font-medium'
-                      }`}
-                    >
-                      {project.status === 'live' ? t.statusLive : t.statusCompleted}
+                    <span className="font-mono text-mono-sm text-light-on-surface-variant text-end leading-tight max-w-[45%]">
+                      {project.origin === 'client'
+                        ? t.originClient
+                        : project.origin === 'founder'
+                        ? t.originFounder
+                        : project.origin === 'academic'
+                        ? t.originAcademic
+                        : t.originCollaborative}
                     </span>
                   </div>
+
+                  <span
+                    className={`font-mono text-mono-sm font-medium ${
+                      project.status === 'live'
+                        ? 'text-success'
+                        : project.status === 'in-development'
+                        ? 'text-warning'
+                        : 'text-deep-burgundy'
+                    }`}
+                  >
+                    {project.status === 'live'
+                      ? t.statusLive
+                      : project.status === 'in-development'
+                      ? t.statusInDevelopment
+                      : t.statusCompleted}
+                  </span>
 
                   <h2 className="font-display text-display-md-mobile md:text-display-md text-deep-burgundy">
                     {project.title[lang]}
@@ -266,6 +282,22 @@ export function PortfolioPage({
                     variant="detailed"
                     onZoomImage={setLightboxShot}
                   />
+                  {project.demoVideoUrl && (
+                    <figure className="mt-3">
+                      <figcaption className="font-mono text-mono-sm text-deep-burgundy mb-2">
+                        {t.demoVideoLabel}
+                      </figcaption>
+                      <video
+                        src={project.demoVideoUrl}
+                        controls
+                        playsInline
+                        preload="metadata"
+                        poster={project.gallery?.[0]?.src}
+                        aria-label={`${t.demoVideoLabel}: ${project.title[lang]}`}
+                        className="w-full rounded-sm border border-light-outline-variant bg-dark-charcoal"
+                      />
+                    </figure>
+                  )}
                 </div>
               </article>
             );

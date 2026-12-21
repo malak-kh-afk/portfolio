@@ -66,20 +66,36 @@ export function SelectedWorkSection({
                   <span className="font-mono text-mono-sm text-light-on-surface-variant">
                     Project {project.index} · {project.categoryLabel[lang]}
                   </span>
-                  <span
-                    className={`font-mono text-mono-sm shrink-0 ${
-                      project.status === 'live'
-                        ? 'text-success font-medium'
-                        : 'text-deep-burgundy font-medium'
-                    }`}
-                  >
-                    {project.status === 'live' ? t.statusLive : t.statusCompleted}
+                  <span className="font-mono text-mono-sm text-light-on-surface-variant text-end leading-tight max-w-[45%]">
+                    {project.origin === 'client'
+                      ? t.originClient
+                      : project.origin === 'founder'
+                      ? t.originFounder
+                      : project.origin === 'academic'
+                      ? t.originAcademic
+                      : t.originCollaborative}
                   </span>
                 </div>
 
                 <h3 className="font-headline text-headline-lg-mobile md:text-headline-lg text-deep-burgundy">
                   {project.title[lang]}
                 </h3>
+
+                <span
+                  className={`font-mono text-mono-sm font-medium ${
+                    project.status === 'live'
+                      ? 'text-success'
+                      : project.status === 'in-development'
+                      ? 'text-warning'
+                      : 'text-deep-burgundy'
+                  }`}
+                >
+                  {project.status === 'live'
+                    ? t.statusLive
+                    : project.status === 'in-development'
+                    ? t.statusInDevelopment
+                    : t.statusCompleted}
+                </span>
 
                 <ProjectMockup
                   projectId={project.id}

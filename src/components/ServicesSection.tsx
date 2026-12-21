@@ -46,26 +46,22 @@ function ServiceMockup({ serviceKey }: { serviceKey: ServiceKey }) {
       <div className="hidden md:flex rounded-sm bg-soft-blush border border-light-outline-variant p-gutter-md flex-col gap-2">
         <div className="flex items-center justify-between border-b border-light-outline-variant pb-1.5">
           <span className="font-mono text-mono-sm text-deep-burgundy">
-            Executive KPI View
+            Dashboard layout preview
           </span>
           <span className="font-mono text-mono-sm text-success">Power BI · SQL</span>
         </div>
         <div className="grid grid-cols-3 gap-2">
           <div className="bg-light-surface-container-low rounded-sm p-2 border border-light-outline-variant">
             <span className="font-mono text-mono-sm text-light-on-surface-variant block">
-              Margin
+              Sales trends
             </span>
-            <span className="font-headline text-headline-md text-deep-burgundy tabular-nums">
-              31.4%
-            </span>
+            <span className="block h-6 mt-1 rounded-xs bg-primary-rose/20" aria-hidden="true" />
           </div>
           <div className="bg-light-surface-container-low rounded-sm p-2 border border-light-outline-variant">
             <span className="font-mono text-mono-sm text-light-on-surface-variant block">
-              Retention
+              Stock overview
             </span>
-            <span className="font-headline text-headline-md text-deep-burgundy tabular-nums">
-              84.2%
-            </span>
+            <span className="block h-6 mt-1 rounded-xs bg-deep-burgundy/10" aria-hidden="true" />
           </div>
           <div className="bg-light-surface-container-low rounded-sm p-2 border border-light-outline-variant flex items-end gap-1 min-h-[58px]">
             <span className="flex-1 bg-dusty-pink h-4 rounded-xs" />
@@ -82,7 +78,7 @@ function ServiceMockup({ serviceKey }: { serviceKey: ServiceKey }) {
       <div className="hidden md:flex rounded-sm bg-soft-blush border border-light-outline-variant p-gutter-md flex-col gap-2">
         <div className="flex items-center justify-between border-b border-light-outline-variant pb-1.5">
           <span className="font-mono text-mono-sm text-deep-burgundy">
-            Operations Console
+            Operations preview · sample
           </span>
           <span className="font-mono text-mono-sm text-deep-burgundy">
             Orders &amp; Stock
@@ -90,12 +86,12 @@ function ServiceMockup({ serviceKey }: { serviceKey: ServiceKey }) {
         </div>
         <div className="bg-light-surface-container-low rounded-sm border border-light-outline-variant divide-y divide-light-outline-variant font-mono text-mono-sm">
           <div className="px-2.5 py-1.5 flex items-center justify-between">
-            <span className="text-deep-burgundy">#ORD-4082 · Tunis</span>
-            <span className="text-success">Paid</span>
+            <span className="text-deep-burgundy">Order workflow</span>
+            <span className="text-success">Example</span>
           </div>
           <div className="px-2.5 py-1.5 flex items-center justify-between">
-            <span className="text-deep-burgundy">#ORD-4083 · Sfax</span>
-            <span className="text-deep-burgundy">Processing</span>
+            <span className="text-deep-burgundy">Stock tracking</span>
+            <span className="text-deep-burgundy">Example</span>
           </div>
         </div>
       </div>
@@ -219,7 +215,7 @@ export function ServicesSection({
                 </ul>
               </div>
 
-              <footer className="pt-3 md:pt-gutter-md border-t border-light-outline-variant flex items-center justify-between gap-3">
+              <footer className="pt-3 md:pt-gutter-md border-t border-light-outline-variant flex flex-col sm:flex-row sm:items-center justify-between gap-2 sm:gap-3">
                 <button
                   type="button"
                   onClick={() => onDiscussService(service.inquiryServiceIndex)}
@@ -231,7 +227,7 @@ export function ServicesSection({
                     aria-hidden="true"
                   />
                 </button>
-                <span className="font-mono text-mono-sm text-light-on-surface-variant shrink-0">
+                <span className="font-mono text-mono-sm text-light-on-surface-variant">
                   {service.timeline[lang]}
                 </span>
               </footer>

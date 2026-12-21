@@ -41,12 +41,25 @@ export default function App() {
   useEffect(() => {
     document.documentElement.lang = lang;
     document.documentElement.dir = lang === 'ar' ? 'rtl' : 'ltr';
+    document.title = t.seoTitle;
+    document
+      .querySelector('meta[name="description"]')
+      ?.setAttribute('content', t.seoDescription);
+    document
+      .querySelector('meta[property="og:title"]')
+      ?.setAttribute('content', t.seoTitle);
+    document
+      .querySelector('meta[property="og:description"]')
+      ?.setAttribute('content', t.seoDescription);
+    document
+      .querySelector('meta[property="og:locale"]')
+      ?.setAttribute('content', t.seoLocale);
     try {
       window.localStorage.setItem(LANG_STORAGE_KEY, lang);
     } catch {
       // Ignore storage write issues.
     }
-  }, [lang]);
+  }, [lang, t]);
 
   useEffect(() => {
     const onHashChange = () => {
@@ -181,7 +194,6 @@ export default function App() {
             onAction={() => navigate('home', 'contact')}
           />
           <ContactSection
-            lang={lang}
             t={t}
             presetServiceIndex={presetServiceIndex}
             presetNote={presetNote}

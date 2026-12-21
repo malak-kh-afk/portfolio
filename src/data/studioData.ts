@@ -24,6 +24,13 @@ export const STUDIO_CONTACT = {
 };
 
 export interface StudioTranslations {
+  seoTitle: string;
+  seoDescription: string;
+  seoLocale: string;
+  primaryNavLabel: string;
+  languageSelectorLabel: string;
+  openMenuLabel: string;
+  closeMenuLabel: string;
   brandLocation: string;
   navHome: string;
   navServices: string;
@@ -38,6 +45,7 @@ export interface StudioTranslations {
   heroDesc: string;
   heroTagline: string;
   heroSupport: string;
+  heroFeaturedWork: string;
   servicesEyebrow: string;
   servicesTitle: string;
   servicesIntro: string;
@@ -75,6 +83,7 @@ export interface StudioTranslations {
   contactChannels: string;
   copiedLabel: string;
   copyLabel: string;
+  copyFailed: string;
   formName: string;
   formNamePlaceholder: string;
   formEmail: string;
@@ -92,14 +101,16 @@ export interface StudioTranslations {
   formDesc: string;
   formDescPlaceholder: string;
   formReady: string;
+  formProviderNotice: string;
   formSubmit: string;
   formNote: string;
-  formSavedTitle: string;
+  formSuccessTitle: string;
+  formErrorMessage: string;
+  formNotConfigured: string;
+  formSubmitting: string;
   formSendEmail: string;
   formSendWhatsApp: string;
   formSendAnother: string;
-  formRecentTitle: string;
-  formClearRecent: string;
   portfolioEyebrow: string;
   portfolioTitle: string;
   portfolioDesc: string;
@@ -115,6 +126,12 @@ export interface StudioTranslations {
   showingLabel: (visible: number, total: number) => string;
   statusLive: string;
   statusCompleted: string;
+  statusInDevelopment: string;
+  originClient: string;
+  originFounder: string;
+  originAcademic: string;
+  originCollaborative: string;
+  demoVideoLabel: string;
   caseChallenge: string;
   caseSolution: string;
   caseArchitecture: string;
@@ -133,6 +150,14 @@ export interface StudioTranslations {
 
 export const TRANSLATIONS: Record<Language, StudioTranslations> = {
   en: {
+    seoTitle: 'MK Digital Studio — Web, Data & Digital Solutions',
+    seoDescription:
+      'Independent digital studio founded by Malak Kharbech in Tunisia. Web development, business intelligence, custom business tools, and practical automation.',
+    seoLocale: 'en_US',
+    primaryNavLabel: 'Primary navigation',
+    languageSelectorLabel: 'Language selector',
+    openMenuLabel: 'Open navigation menu',
+    closeMenuLabel: 'Close navigation menu',
     brandLocation: 'Tunisia & Worldwide',
     navHome: 'Home',
     navServices: 'Services',
@@ -150,13 +175,14 @@ export const TRANSLATIONS: Record<Language, StudioTranslations> = {
     heroTagline: 'We turn ideas into digital solutions.',
     heroSupport:
       'Web development, business intelligence, and custom software built around measurable business needs.',
+    heroFeaturedWork: 'Featured project · Client work',
     servicesEyebrow: 'Studio Capabilities',
     servicesTitle: 'What can we build for you?',
     servicesIntro:
       'Every project starts with a clear goal, realistic timeline, and direct collaboration from first sketch to launch.',
     servicesDiscuss: 'Discuss Your Project',
     workEyebrow: 'Selected Work · Live Sites, Apps & Dashboards',
-    workTitle: 'Real products. Proven execution.',
+    workTitle: 'Selected work. Clear details.',
     workDesc:
       'Live websites, deployed web applications, real UI screenshots, and documented Power BI & AI projects.',
     workNote:
@@ -195,6 +221,7 @@ export const TRANSLATIONS: Record<Language, StudioTranslations> = {
     contactChannels: 'Direct Channels',
     copiedLabel: 'Copied',
     copyLabel: 'Copy',
+    copyFailed: 'Could not copy. Select the text to copy it manually.',
     formName: 'Full name *',
     formNamePlaceholder: 'Amira Ben Salem',
     formEmail: 'Email *',
@@ -211,18 +238,19 @@ export const TRANSLATIONS: Record<Language, StudioTranslations> = {
     formTimelinePlaceholder: 'e.g. 2–4 weeks, or flexible',
     formDesc: 'Project description *',
     formDescPlaceholder: 'Tell us your goal, what you need built, or the problem you want to solve...',
-    formReady: 'Replies fastest on WhatsApp or email within 24 hours.',
-    formSubmit: 'Prepare Project Brief',
-    formNote:
-      'Your brief is ready. Send it immediately via WhatsApp (fastest response) or open it in your email app.',
-    formSavedTitle: 'Project brief ready to send',
+    formReady: 'Your details are not saved in this browser. Choose a send option to contact the studio.',
+    formProviderNotice: 'When submitted, your inquiry is sent through Formspree to the studio. It is not saved in this browser.',
+    formSubmit: 'Send Project Inquiry',
+    formNote: 'Your project inquiry has been sent. We’ll be in touch soon.',
+    formSuccessTitle: 'Inquiry sent',
+    formErrorMessage: 'We could not send your inquiry. Please try again or contact us directly.',
+    formNotConfigured: 'The online form is not connected yet. Send your prepared brief by email or WhatsApp instead.',
+    formSubmitting: 'Sending…',
     formSendEmail: 'Send via Email',
     formSendWhatsApp: 'Send via WhatsApp',
-    formSendAnother: 'Start Another Brief',
-    formRecentTitle: 'Recent saved briefs',
-    formClearRecent: 'Clear',
+    formSendAnother: 'Send Another Inquiry',
     portfolioEyebrow: 'Case Studies & Live Work · Tunisia & Worldwide',
-    portfolioTitle: 'Real products. Proven execution.',
+    portfolioTitle: 'Selected work. Clear details.',
     portfolioDesc:
       'Live client and founder-built websites, real Power BI screenshots, and full product UI captures from CloudForge, Souqi, and more.',
     portfolioNote:
@@ -238,6 +266,12 @@ export const TRANSLATIONS: Record<Language, StudioTranslations> = {
     showingLabel: (visible, total) => `Showing ${visible} of ${total} projects`,
     statusLive: 'Live',
     statusCompleted: 'Completed',
+    statusInDevelopment: 'In development',
+    originClient: 'Client project',
+    originFounder: 'Founder-built',
+    originAcademic: 'Academic study',
+    originCollaborative: 'Collaborative project',
+    demoVideoLabel: 'Project demonstration',
     caseChallenge: 'Challenge',
     caseSolution: 'Solution',
     caseArchitecture: 'Highlights & Architecture',
@@ -269,6 +303,14 @@ export const TRANSLATIONS: Record<Language, StudioTranslations> = {
     ],
   },
   fr: {
+    seoTitle: 'MK Digital Studio — Web, Data & Solutions Numériques',
+    seoDescription:
+      'Studio numérique indépendant fondé par Malak Kharbech en Tunisie. Développement web, business intelligence, outils métier et automatisation.',
+    seoLocale: 'fr_FR',
+    primaryNavLabel: 'Navigation principale',
+    languageSelectorLabel: 'Choix de la langue',
+    openMenuLabel: 'Ouvrir le menu de navigation',
+    closeMenuLabel: 'Fermer le menu de navigation',
     brandLocation: 'Tunisie & International',
     navHome: 'Accueil',
     navServices: 'Services',
@@ -286,6 +328,7 @@ export const TRANSLATIONS: Record<Language, StudioTranslations> = {
     heroTagline: 'Nous transformons les idées en solutions digitales.',
     heroSupport:
       'Développement web, business intelligence et logiciels métier pensés pour vos objectifs réels.',
+    heroFeaturedWork: 'Projet à la une · Projet client',
     servicesEyebrow: 'Expertises du Studio',
     servicesTitle: 'Que pouvons-nous construire pour vous ?',
     servicesIntro:
@@ -331,6 +374,7 @@ export const TRANSLATIONS: Record<Language, StudioTranslations> = {
     contactChannels: 'Canaux Directs',
     copiedLabel: 'Copié',
     copyLabel: 'Copier',
+    copyFailed: 'Copie impossible. Sélectionnez le texte pour le copier manuellement.',
     formName: 'Nom complet *',
     formNamePlaceholder: 'Amira Ben Salem',
     formEmail: 'E-mail *',
@@ -347,18 +391,19 @@ export const TRANSLATIONS: Record<Language, StudioTranslations> = {
     formTimelinePlaceholder: 'ex. 2–4 semaines, ou flexible',
     formDesc: 'Description du projet *',
     formDescPlaceholder: 'Expliquez votre objectif, le besoin ou le problème à résoudre...',
-    formReady: 'Réponse rapide sous 24h sur WhatsApp ou par e-mail.',
-    formSubmit: 'Préparer le brief',
-    formNote:
-      'Votre brief est prêt. Envoyez-le directement via WhatsApp (réponse la plus rapide) ou par e-mail.',
-    formSavedTitle: 'Brief prêt à envoyer',
+    formReady: 'Vos informations ne sont pas enregistrées dans ce navigateur. Choisissez un moyen pour contacter le studio.',
+    formProviderNotice: 'À l’envoi, votre demande passe par Formspree pour parvenir au studio. Elle n’est pas enregistrée dans ce navigateur.',
+    formSubmit: 'Envoyer la demande',
+    formNote: 'Votre demande a été envoyée. Nous vous répondrons prochainement.',
+    formSuccessTitle: 'Demande envoyée',
+    formErrorMessage: 'Votre demande n’a pas pu être envoyée. Réessayez ou contactez-nous directement.',
+    formNotConfigured: 'Le formulaire en ligne n’est pas encore connecté. Envoyez votre brief par e-mail ou WhatsApp.',
+    formSubmitting: 'Envoi en cours…',
     formSendEmail: 'Envoyer par e-mail',
     formSendWhatsApp: 'Envoyer sur WhatsApp',
-    formSendAnother: 'Nouveau brief',
-    formRecentTitle: 'Briefs enregistrés',
-    formClearRecent: 'Effacer',
+    formSendAnother: 'Envoyer une autre demande',
     portfolioEyebrow: 'Études de Cas & Projets en Ligne · Tunisie & International',
-    portfolioTitle: 'Des produits réels. Une exécution concrète.',
+    portfolioTitle: 'Projets sélectionnés. Détails transparents.',
     portfolioDesc:
       "Sites en ligne, vraies captures Power BI et écrans produits complets issus de CloudForge, Souqi et Moon Architecte.",
     portfolioNote:
@@ -374,6 +419,12 @@ export const TRANSLATIONS: Record<Language, StudioTranslations> = {
     showingLabel: (visible, total) => `Affichage de ${visible} sur ${total} projets`,
     statusLive: 'En ligne',
     statusCompleted: 'Terminé',
+    statusInDevelopment: 'En développement',
+    originClient: 'Projet client',
+    originFounder: 'Créé par la fondatrice',
+    originAcademic: 'Projet académique',
+    originCollaborative: 'Projet collaboratif',
+    demoVideoLabel: 'Démonstration du projet',
     caseChallenge: 'Défi',
     caseSolution: 'Solution',
     caseArchitecture: 'Points clés & Architecture',
@@ -405,6 +456,14 @@ export const TRANSLATIONS: Record<Language, StudioTranslations> = {
     ],
   },
   ar: {
+    seoTitle: 'MK Digital Studio — الويب والبيانات والحلول الرقمية',
+    seoDescription:
+      'استوديو رقمي مستقل أسسته ملاك خرباش في تونس. تطوير الويب وذكاء الأعمال وأدوات الشركات والأتمتة العملية.',
+    seoLocale: 'ar_TN',
+    primaryNavLabel: 'التنقل الرئيسي',
+    languageSelectorLabel: 'اختيار اللغة',
+    openMenuLabel: 'فتح قائمة التنقل',
+    closeMenuLabel: 'إغلاق قائمة التنقل',
     brandLocation: 'تونس والعالم',
     navHome: 'الرئيسية',
     navServices: 'الخدمات',
@@ -422,13 +481,14 @@ export const TRANSLATIONS: Record<Language, StudioTranslations> = {
     heroTagline: 'نحوّل الأفكار إلى حلول رقمية.',
     heroSupport:
       'تطوير الويب وذكاء الأعمال والبرمجيات المخصصة المصممة حول احتياجات عملك الفعلية.',
+    heroFeaturedWork: 'مشروع مميز · مشروع لعميل',
     servicesEyebrow: 'قدرات الاستوديو',
     servicesTitle: 'ماذا يمكننا أن نبني لك؟',
     servicesIntro:
       'يبدأ كل مشروع بهدف واضح وجدول زمني واقعي وتواصل مباشر حتى الإطلاق.',
     servicesDiscuss: 'ناقش مشروعك',
     workEyebrow: 'أعمال مختارة · مواقع وتطبيقات ولوحات حقيقية',
-    workTitle: 'منتجات حقيقية. تنفيذ موثق.',
+    workTitle: 'أعمال مختارة. تفاصيل واضحة.',
     workDesc:
       'مواقع منشورة وتطبيقات ويب عاملة ولقطات شاشة حقيقية ومشاريع Power BI وذكاء اصطناعي موثقة.',
     workNote:
@@ -467,6 +527,7 @@ export const TRANSLATIONS: Record<Language, StudioTranslations> = {
     contactChannels: 'قنوات التواصل المباشر',
     copiedLabel: 'تم النسخ',
     copyLabel: 'نسخ',
+    copyFailed: 'تعذر النسخ. حدد النص لنسخه يدوياً.',
     formName: 'الاسم الكامل *',
     formNamePlaceholder: 'أميرة بن سالم',
     formEmail: 'البريد الإلكتروني *',
@@ -483,18 +544,19 @@ export const TRANSLATIONS: Record<Language, StudioTranslations> = {
     formTimelinePlaceholder: 'مثال: 2–4 أسابيع أو مرن',
     formDesc: 'وصف المشروع *',
     formDescPlaceholder: 'اشرح هدفك وما تحتاج إلى بنائه أو المشكلة التي تريد حلها...',
-    formReady: 'رد سريع خلال 24 ساعة عبر واتساب أو البريد الإلكتروني.',
-    formSubmit: 'تجهيز ملخص المشروع',
-    formNote:
-      'ملخص مشروعك جاهز. أرسله فوراً عبر واتساب (أسرع استجابة) أو افتحه في تطبيق البريد.',
-    formSavedTitle: 'ملخص المشروع جاهز للإرسال',
+    formReady: 'لا تُحفظ بياناتك في هذا المتصفح. اختر وسيلة لإرسال استفسارك إلى الاستوديو.',
+    formProviderNotice: 'عند الإرسال، يمر استفسارك عبر Formspree إلى الاستوديو. ولا يُحفظ في هذا المتصفح.',
+    formSubmit: 'إرسال استفسار المشروع',
+    formNote: 'تم إرسال استفسارك. سنتواصل معك قريباً.',
+    formSuccessTitle: 'تم إرسال الاستفسار',
+    formErrorMessage: 'تعذر إرسال الاستفسار. حاول مجدداً أو تواصل معنا مباشرة.',
+    formNotConfigured: 'لم يتم ربط النموذج الإلكتروني بعد. أرسل ملخصك عبر البريد أو واتساب.',
+    formSubmitting: 'جارٍ الإرسال…',
     formSendEmail: 'إرسال عبر البريد',
     formSendWhatsApp: 'إرسال عبر واتساب',
-    formSendAnother: 'بدء ملخص جديد',
-    formRecentTitle: 'الطلبات المحفوظة مؤخراً',
-    formClearRecent: 'مسح',
+    formSendAnother: 'إرسال استفسار آخر',
     portfolioEyebrow: 'دراسات حالة وأعمال حية · تونس والعالم',
-    portfolioTitle: 'منتجات حقيقية. تنفيذ موثق.',
+    portfolioTitle: 'أعمال مختارة. تفاصيل واضحة.',
     portfolioDesc:
       'مواقع منشورة، لقطات Power BI حقيقية، وواجهات فعلية من CloudForge وSouqi وMoon Architecte.',
     portfolioNote:
@@ -510,6 +572,12 @@ export const TRANSLATIONS: Record<Language, StudioTranslations> = {
     showingLabel: (visible, total) => `عرض ${visible} من ${total} مشاريع`,
     statusLive: 'مباشر',
     statusCompleted: 'مكتمل',
+    statusInDevelopment: 'قيد التطوير',
+    originClient: 'مشروع لعميل',
+    originFounder: 'من تنفيذ المؤسِّسة',
+    originAcademic: 'مشروع أكاديمي',
+    originCollaborative: 'مشروع تعاوني',
+    demoVideoLabel: 'عرض توضيحي للمشروع',
     caseChallenge: 'التحدي',
     caseSolution: 'الحل',
     caseArchitecture: 'أبرز المزايا والبنية',
@@ -816,9 +884,9 @@ export const PROCESS_STEPS: {
     eyebrow: { en: '01 — Discover', fr: '01 — Découvrir', ar: '01 — استكشاف' },
     title: { en: 'Discover', fr: 'Découvrir', ar: 'استكشاف' },
     body: {
-      en: 'Quick call or WhatsApp chat to align on goals, examples, and budget.',
-      fr: 'Échange rapide sur vos objectifs, inspirations et budget.',
-      ar: 'محادثة سريعة لتحديد الأهداف والأمثلة والميزانية.',
+      en: 'A focused conversation about your goals, audience, references, budget, and constraints.',
+      fr: 'Un échange ciblé sur vos objectifs, votre public, vos références, votre budget et vos contraintes.',
+      ar: 'محادثة مركزة حول أهدافك وجمهورك والأمثلة والميزانية والقيود.',
     },
   },
   {
@@ -826,9 +894,9 @@ export const PROCESS_STEPS: {
     eyebrow: { en: '02 — Plan', fr: '02 — Planifier', ar: '02 — تخطيط' },
     title: { en: 'Plan', fr: 'Planifier', ar: 'تخطيط' },
     body: {
-      en: 'Clear scope, fixed deliverables, and realistic launch timeline.',
-      fr: 'Périmètre précis, livrables clairs et calendrier réaliste.',
-      ar: 'نطاق عمل محدد ومخرجات واضحة وموعد إطلاق واقعي.',
+      en: 'Agree on written scope, deliverables, estimate, and schedule before work begins.',
+      fr: 'Validez le périmètre, les livrables, l’estimation et le calendrier avant le démarrage.',
+      ar: 'اتفق على نطاق العمل والمخرجات والتكلفة التقديرية والجدول قبل بدء التنفيذ.',
     },
   },
   {
@@ -836,9 +904,9 @@ export const PROCESS_STEPS: {
     eyebrow: { en: '03 — Build', fr: '03 — Construire', ar: '03 — بناء' },
     title: { en: 'Build', fr: 'Construire', ar: 'بناء' },
     body: {
-      en: 'Design, develop, test, and share live preview links as progress happens.',
-      fr: 'Conception, développement et aperçus en ligne au fil de l’avancement.',
-      ar: 'تصميم وتطوير ومشاركة روابط معاينة مباشرة أولاً بأول.',
+      en: 'Design and build in agreed milestones, with previews and feedback along the way.',
+      fr: 'Conception et réalisation par étapes convenues, avec aperçus et retours réguliers.',
+      ar: 'تصميم وتنفيذ وفق مراحل متفق عليها، مع معاينات وملاحظات خلال العمل.',
     },
   },
   {
@@ -846,9 +914,9 @@ export const PROCESS_STEPS: {
     eyebrow: { en: '04 — Deliver', fr: '04 — Livrer', ar: '04 — تسليم' },
     title: { en: 'Deliver', fr: 'Livrer', ar: 'تسليم' },
     body: {
-      en: 'Launch smoothly with agreed handover, documentation, and post-launch support.',
-      fr: 'Mise en ligne avec passation claire, documentation et suivi convenu.',
-      ar: 'إطلاق سلس مع التسليم والتوثيق والدعم المتفق عليه.',
+      en: 'Test, launch, and hand over access and documentation with any support agreed in the plan.',
+      fr: 'Testez, mettez en ligne et transmettez les accès et la documentation selon le suivi convenu.',
+      ar: 'اختبر وأطلق وسلّم صلاحيات الوصول والتوثيق وفق الدعم المتفق عليه في الخطة.',
     },
     highlight: true,
   },
@@ -859,7 +927,9 @@ export interface ProjectDef {
   index: string;
   category: Exclude<ProjectCategory, 'all'>;
   categoryLabel: Record<Language, string>;
-  status: 'live' | 'completed';
+  status: 'live' | 'completed' | 'in-development';
+  origin: 'client' | 'founder' | 'academic' | 'collaborative';
+  demoVideoUrl?: string;
   inquiryServiceIndex: number;
   title: Record<Language, string>;
   shortSummary: Record<Language, string>;
@@ -967,10 +1037,10 @@ export const BI_STUDIES: BiStudyItem[] = [
   {
     id: 'student-dwh',
     title: 'Student Wellbeing Analytics DWH',
-    subtitle: '5,000 records · Star schema · Power BI & ML',
+    subtitle: 'Simulated dataset · Star schema · Power BI & ML',
     tag: 'DWH · BI',
     detail:
-      'Simulated 4-semester dataset (5,000 records) cleaned with Pandas/NumPy and modeled into fact_student_wellbeing + 4 dimensions. Built Power BI dashboards plus Logistic Regression (~99%), Random Forest (~88%, top feature: anxiety_score 0.43), and K-Means clustering.',
+      'A simulated 4-semester dataset was cleaned with Pandas/NumPy and modeled into fact_student_wellbeing plus four dimensions. The project includes Power BI dashboards, Logistic Regression, Random Forest, and K-Means clustering.',
     tools: ['Python', 'SQL', 'Power BI', 'Scikit-learn'],
     repoUrl: 'https://github.com/malak-kh-afk/student-wellbeing-analytics-dwh',
   },
@@ -996,6 +1066,7 @@ export const PROJECTS: ProjectDef[] = [
       ar: 'موقع مكتب هندسة معمارية',
     },
     status: 'live',
+    origin: 'client',
     inquiryServiceIndex: 0,
     title: {
       en: 'Moon Architecte',
@@ -1063,6 +1134,7 @@ export const PROJECTS: ProjectDef[] = [
       ar: 'تطبيق إدارة متاجر',
     },
     status: 'live',
+    origin: 'founder',
     inquiryServiceIndex: 3,
     title: {
       en: 'Souqi',
@@ -1120,6 +1192,7 @@ export const PROJECTS: ProjectDef[] = [
       ar: 'الذكاء الاصطناعي وأتمتة البنية التحتية',
     },
     status: 'completed',
+    origin: 'client',
     inquiryServiceIndex: 4,
     title: {
       en: 'CloudForge',
@@ -1180,6 +1253,7 @@ export const PROJECTS: ProjectDef[] = [
       ar: 'البيانات وذكاء الأعمال',
     },
     status: 'completed',
+    origin: 'academic',
     inquiryServiceIndex: 2,
     title: {
       en: 'Power BI & Data Science Suite',
@@ -1210,7 +1284,7 @@ export const PROJECTS: ProjectDef[] = [
       en: [
         'Baby Screen Exposure Survey BI: interactive Tunisian parents Power BI dashboard with Power Query, DAX & Excel',
         'Heart Disease Clustering: K-Means, K-Medoids & Hierarchical Clustering with Elbow Method & dendrogram',
-        'Student Wellbeing Analytics DWH: 5,000 records, 4 semesters, star schema, Logistic Regression (~99%), Random Forest (~88%)',
+        'Student Wellbeing Analytics DWH: simulated records across four semesters, a star schema, and classification and clustering workflows',
         'Bizerte Bridge Traffic Prediction: time-series forecasting supporting bridge-opening schedules',
       ],
       fr: [
@@ -1222,7 +1296,7 @@ export const PROJECTS: ProjectDef[] = [
       ar: [
         'لوحة تعرض الرضّع للشاشات: تقرير Power BI تفاعلي لاستبيان تونسي باستخدام DAX وPower Query',
         'تجميع أمراض القلب: K-Means وK-Medoids والتجميع الهرمي مع مخطط Dendrogram',
-        'مستودع صحة الطلبة: 5,000 سجل عبر 4 فصول ومخطط نجمي وانحدار لوجستي وغابة عشوائية',
+        'مستودع صحة الطلبة: بيانات محاكاة لأربعة فصول ومخطط نجمي ومسارات للتصنيف والتجميع',
         'التنبؤ بمرور جسر بنزرت: تحليل سلاسل زمنية لدعم جدولة فتح الجسر',
       ],
     },
@@ -1261,6 +1335,7 @@ export const PROJECTS: ProjectDef[] = [
       ar: 'منصة تجارة إلكترونية',
     },
     status: 'completed',
+    origin: 'founder',
     inquiryServiceIndex: 1,
     title: {
       en: 'Shopna',
@@ -1318,6 +1393,7 @@ export const PROJECTS: ProjectDef[] = [
       ar: 'نظام إدارة أعمال',
     },
     status: 'completed',
+    origin: 'collaborative',
     inquiryServiceIndex: 3,
     title: {
       en: 'Smart Library',

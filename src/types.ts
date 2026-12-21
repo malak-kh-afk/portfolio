@@ -36,11 +36,6 @@ export interface InquiryFormData {
   description: string;
 }
 
-export interface SubmittedInquiry extends InquiryFormData {
-  id: string;
-  submittedAt: string;
-}
-
 export interface BiStudyItem {
   id: string;
   title: string;
